@@ -1,0 +1,2536 @@
+<!doctype html>
+<html lang="pt-BR" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Eduardo Viegas | Portfólio de Comunicação</title>
+  <meta name="description" content="Portfólio de Eduardo Viegas, profissional de marketing e comunicação em Brasília: planejamento, coordenação de projetos e produção de conteúdo e audiovisual.">
+  <meta name="theme-color" content="#F6F2EA">
+  <meta name="color-scheme" content="light">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Eduardo Viegas | Portfólio de Comunicação">
+  <meta property="og:description" content="Planejamento, coordenação de projetos e produção de conteúdo em Brasília.">
+  <!-- EDITAR (opcional): imagem de compartilhamento em redes sociais (1200 × 630 px). Precisa ser um endereço completo. -->
+  <!-- <meta property="og:image" content="https://SEU-USUARIO.github.io/SEU-REPOSITORIO/assets/compartilhamento.jpg"> -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='8' y='8' width='54' height='54' rx='12' fill='%23E9A23B'/%3E%3Crect x='2' y='2' width='54' height='54' rx='12' fill='%23141A19'/%3E%3Ctext x='29' y='38' text-anchor='middle' font-family='Arial,Helvetica,sans-serif' font-weight='700' font-size='22' fill='%23E9A23B'%3EEV%3C/text%3E%3C/svg%3E">
+
+  <!--
+    ================================================================
+    GUIA RÁPIDO DE EDIÇÃO
+    · Procure por "SUBSTITUIR" para trocar imagens e por "EDITAR" para textos e links.
+    · As imagens ficam na pasta ./assets/, ao lado deste arquivo. Se um arquivo
+      ainda não existir, o site mostra a composição tipográfica no lugar ou esconde a foto. Nada quebra.
+    · Fotos em uso: eduardo-viegas.webp (painel verde), eduardo-fotografando.webp (cartão do topo),
+      bastidores-camara.webp (Parlamentares) e eduardo-congresso.webp (Contato).
+      Canaã Digital: canaa-digital-capa.webp (logo) e canaa-digital-01/02/03.webp (capas que abrem os vídeos).
+    · Links com href="" ficam ocultos automaticamente. Só preencha com links reais.
+    · Cases e vídeos em rascunho (data-rascunho) só aparecem em index.html?rascunho
+    · Trabalhos para parlamentares: veja o bloco "EDITAR — TRABALHOS PARA PARLAMENTARES"
+      (destaques, lista completa do botão "Ver todos" e modelo de vídeo que toca no site).
+    · Trabalhos para igreja: veja o bloco "EDITAR — TRABALHOS PARA IGREJA".
+    · Coordenação de projetos de marketing: fotos em ./assets/coordenacao-*.webp; veja o bloco
+      "EDITAR — COORDENAÇÃO DE PROJETOS DE MARKETING".
+    · Êxodo Quadros: fotos e painel em ./assets/exodo-*.webp; veja o bloco "EDITAR — ÊXODO QUADROS".
+    ================================================================
+  -->
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Inter:wght@400..700&display=swap">
+
+  <script>
+    (function () {
+      var raiz = document.documentElement;
+      raiz.classList.remove('no-js');
+      raiz.classList.add('js');
+      if (/[?&]rascunho\b/.test(location.search)) raiz.classList.add('modo-rascunho');
+    })();
+  </script>
+
+  <style>
+    /* ============================================================
+       1. Base visual
+       ============================================================ */
+    :root {
+      --bg: #F6F2EA;            /* off-white quente */
+      --bg-fundo: #EEE7D9;      /* faixa de seção */
+      --papel: #FFFCF6;         /* cartões */
+      --tinta: #141A19;         /* texto quase preto */
+      --tinta-2: #3E4745;       /* texto secundário */
+      --linha: rgba(20, 26, 25, .18);
+      --petroleo: #0E5A57;      /* ações */
+      --petroleo-escuro: #0A4341;
+      --petroleo-claro: #DCE9E5;
+      --ambar: #E9A23B;         /* detalhes pontuais */
+      --ambar-suave: #F3C77C;
+      --claro: #F6F2EA;
+
+      --fonte-titulo: "Bricolage Grotesque", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      --fonte-texto: "Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+      --raio: 14px;
+      --borda: 1.5px solid var(--tinta);
+      --desloc: clamp(6px, 1vw, 12px);
+      --container: 1240px;
+      --margem: clamp(1.25rem, 4vw, 3rem);
+      --secao: clamp(4.5rem, 10vw, 8.5rem);
+      --header-h: 64px;
+      --foco: var(--tinta);
+    }
+    @media (min-width: 861px) { :root { --header-h: 76px; } }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+    @media (prefers-reduced-motion: no-preference) { html { scroll-behavior: smooth; } }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--tinta);
+      font-family: var(--fonte-texto);
+      font-size: 1.0625rem;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+    img, svg { display: block; max-width: 100%; }
+    img { height: auto; }
+    a { color: inherit; }
+    p, figure { margin: 0; }
+    h1, h2, h3 {
+      margin: 0;
+      font-family: var(--fonte-titulo);
+      font-weight: 800;
+      line-height: 1.02;
+      letter-spacing: -.02em;
+      text-wrap: balance;
+    }
+    p { text-wrap: pretty; }
+    ::selection { background: var(--ambar-suave); color: var(--tinta); }
+
+    :focus-visible { outline: 3px solid var(--foco); outline-offset: 3px; border-radius: 6px; }
+    main:focus { outline: none; }
+
+    .visualmente-oculto {
+      position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0;
+      overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+    }
+
+    .pular {
+      position: absolute; left: var(--margem); top: .75rem; z-index: 100;
+      padding: .7rem 1.1rem; border-radius: 10px;
+      background: var(--tinta); color: var(--claro);
+      font-weight: 600; text-decoration: none;
+      transform: translateY(-200%);
+    }
+    .pular:focus { transform: none; --foco: var(--ambar); }
+
+    .container {
+      width: 100%;
+      max-width: calc(var(--container) + 2 * var(--margem));
+      margin-inline: auto;
+      padding-inline: var(--margem);
+    }
+
+    .sobrelinha {
+      display: inline-flex; align-items: center; gap: .75rem;
+      font-size: .8rem; font-weight: 700; line-height: 1.3;
+      letter-spacing: .14em; text-transform: uppercase;
+      color: var(--petroleo);
+    }
+    .sobrelinha::before { content: ""; flex: none; width: 28px; height: 2px; background: var(--ambar); }
+    .sobrelinha--clara { color: var(--claro); }
+
+    .destaque {
+      color: var(--petroleo);
+      background: linear-gradient(transparent 62%, var(--ambar-suave) 62%, var(--ambar-suave) 92%, transparent 92%);
+      padding-inline: .05em;
+      -webkit-box-decoration-break: clone;
+      box-decoration-break: clone;
+    }
+
+    .botao {
+      display: inline-flex; align-items: center; justify-content: center; gap: .6rem;
+      min-height: 52px; padding: .8rem 1.35rem;
+      border: var(--borda); border-radius: 12px;
+      font: 600 1rem/1.2 var(--fonte-texto);
+      text-decoration: none;
+      transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease;
+    }
+    .botao svg { width: 18px; height: 18px; flex: none; }
+    .botao-primario { background: var(--petroleo); color: #fff; box-shadow: 4px 4px 0 var(--tinta); }
+    .botao-primario:hover { background: var(--petroleo-escuro); }
+    .botao-secundario { background: transparent; color: var(--tinta); }
+    .botao-secundario:hover { background: var(--papel); }
+    @media (prefers-reduced-motion: no-preference) {
+      .botao-primario:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--tinta); }
+      .botao-primario:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--tinta); }
+    }
+
+    /* Imagens opcionais: a imagem só aparece depois de carregar.
+       Se o arquivo não existir, o script remove a <img> e fica a composição de reserva. */
+    .midia { position: relative; }
+    .midia > img {
+      position: absolute; inset: 0; z-index: 1;
+      width: 100%; height: 100%; object-fit: cover;
+      opacity: 0; transition: opacity .45s ease;
+    }
+    .midia.is-carregada > img { opacity: 1; }
+    .midia.is-carregada > .midia-reserva { visibility: hidden; }
+
+    /* Links sem endereço real não aparecem. */
+    .link-real[href=""], .link-real[href="#"], .link-real:not([href]) { display: none !important; }
+
+    /* ============================================================
+       2. Cabeçalho
+       ============================================================ */
+    .site-header {
+      position: sticky; top: 0; z-index: 50;
+      background: rgba(246, 242, 234, .9);
+      -webkit-backdrop-filter: saturate(1.3) blur(10px);
+      backdrop-filter: saturate(1.3) blur(10px);
+      border-bottom: 1px solid var(--tinta);
+    }
+    .header-inner {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      min-height: var(--header-h);
+    }
+    .marca {
+      display: inline-flex; align-items: center; gap: .7rem;
+      font-family: var(--fonte-titulo); font-weight: 700;
+      font-size: clamp(1.05rem, .95rem + .4vw, 1.25rem); letter-spacing: -.02em;
+      text-decoration: none; white-space: nowrap;
+    }
+    .marca-simbolo {
+      display: grid; place-items: center; flex: none;
+      width: 36px; height: 36px; border-radius: 10px;
+      background: var(--tinta); color: var(--ambar);
+      font-size: .9rem; font-weight: 800; letter-spacing: -.02em;
+      box-shadow: 3px 3px 0 var(--ambar);
+    }
+    .nav-lista { display: flex; align-items: center; gap: .25rem; margin: 0; padding: 0; list-style: none; }
+    .nav-lista a {
+      display: inline-block; padding: .55rem .85rem; border-radius: 10px;
+      font-size: .95rem; font-weight: 500; text-decoration: none;
+      transition: background-color .15s ease;
+    }
+    .nav-lista a:hover { background: rgba(20, 26, 25, .07); }
+    .nav-lista a[aria-current="true"]:not(.nav-cta) {
+      text-decoration: underline; text-decoration-color: var(--ambar);
+      text-decoration-thickness: 3px; text-underline-offset: 7px;
+    }
+    .nav-lista .nav-cta {
+      margin-left: .4rem; background: var(--petroleo); color: #fff;
+      border: var(--borda); font-weight: 600;
+    }
+    .nav-lista .nav-cta:hover { background: var(--petroleo-escuro); }
+
+    .nav-toggle {
+      display: none; align-items: center; gap: .6rem;
+      min-height: 44px; padding: .5rem .9rem;
+      border: var(--borda); border-radius: 12px;
+      background: var(--papel); color: var(--tinta);
+      font: 600 .95rem/1 var(--fonte-texto); cursor: pointer;
+    }
+    .nav-toggle-icone { position: relative; width: 18px; height: 12px; }
+    .nav-toggle-icone span {
+      position: absolute; left: 0; right: 0; height: 2px; border-radius: 2px;
+      background: currentColor; transition: transform .2s ease, top .2s ease;
+    }
+    .nav-toggle-icone span:first-child { top: 1px; }
+    .nav-toggle-icone span:last-child { top: 9px; }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-icone span:first-child { top: 5px; transform: rotate(45deg); }
+    .nav-toggle[aria-expanded="true"] .nav-toggle-icone span:last-child { top: 5px; transform: rotate(-45deg); }
+
+    @media (max-width: 860px) {
+      .no-js .header-inner { flex-wrap: wrap; padding-block: .75rem; }
+      .no-js .nav-lista { flex-wrap: wrap; }
+      .js .nav-toggle { display: inline-flex; }
+      .js .site-nav {
+        display: none;
+        position: absolute; top: 100%; left: 0; right: 0;
+        padding: .5rem var(--margem) 1.5rem;
+        background: var(--bg); border-bottom: 1px solid var(--tinta);
+        box-shadow: 0 24px 32px -24px rgba(20, 26, 25, .35);
+      }
+      .js .site-nav.is-aberto { display: block; }
+      .js .nav-lista { flex-direction: column; align-items: stretch; gap: 0; }
+      .js .nav-lista a {
+        display: block; padding: .95rem .1rem; border-radius: 0;
+        border-bottom: 1px solid var(--linha);
+        font-family: var(--fonte-titulo); font-size: 1.3rem; font-weight: 600;
+      }
+      .js .nav-lista .nav-cta {
+        margin: 1rem 0 0; padding: .9rem 1rem; border: var(--borda); border-radius: 12px;
+        text-align: center; font-size: 1.1rem;
+      }
+    }
+    @media (max-width: 359px) {
+      .marca { gap: .55rem; font-size: 1rem; }
+      .marca-simbolo { width: 32px; height: 32px; font-size: .8rem; }
+      .nav-toggle { padding-inline: .7rem; }
+    }
+
+    /* ============================================================
+       3. Abertura
+       ============================================================ */
+    .hero {
+      padding-block: clamp(2.75rem, 5vw, 4.5rem) clamp(4rem, 7vw, 6rem);
+      background:
+        radial-gradient(60% 55% at 90% 8%, rgba(233, 162, 59, .22) 0%, rgba(233, 162, 59, 0) 70%),
+        radial-gradient(55% 50% at 0% 100%, rgba(14, 90, 87, .13) 0%, rgba(14, 90, 87, 0) 70%),
+        var(--bg);
+      border-bottom: 1px solid var(--tinta);
+      scroll-margin-top: var(--header-h);
+    }
+    .hero-grid { display: grid; gap: clamp(3rem, 6vw, 5rem); align-items: center; }
+    @media (min-width: 900px) {
+      .hero-grid { grid-template-columns: minmax(0, 1.18fr) minmax(0, .82fr); }
+    }
+    @media (min-width: 900px) and (min-height: 760px) {
+      .hero { min-height: calc(100svh - var(--header-h)); display: grid; align-items: center; }
+    }
+
+    .hero-nome {
+      margin-top: 1.1rem;
+      font-size: clamp(3.4rem, 1.6rem + 6.4vw, 6.6rem);
+      line-height: .9; letter-spacing: -.045em;
+    }
+    .hero-nome span { display: block; }
+    .hero-chamada {
+      margin-top: 1.4rem; max-width: 22ch;
+      font-family: var(--fonte-titulo); font-weight: 600;
+      font-size: clamp(1.45rem, 1.05rem + 1.4vw, 2.2rem);
+      line-height: 1.14; letter-spacing: -.02em;
+    }
+    .hero-apresentacao { margin-top: 1.5rem; max-width: 36rem; color: var(--tinta-2); font-size: clamp(1.02rem, .98rem + .2vw, 1.125rem); }
+    .hero-apresentacao p + p { margin-top: .9rem; }
+    .hero-apresentacao strong { color: var(--tinta); font-weight: 600; }
+    .hero-acoes { display: flex; flex-wrap: wrap; gap: .9rem 1rem; margin-top: 2.1rem; }
+    @media (max-width: 479px) { .hero-acoes .botao { flex: 1 1 auto; } }
+    /* Telas largas e baixas (notebooks): o botão "Ver projetos" continua na primeira dobra. */
+    @media (min-width: 900px) {
+      .hero-nome { font-size: clamp(3.4rem, min(1.6rem + 6.4vw, 11vh), 6.6rem); }
+      .hero-chamada { max-width: 26ch; font-size: clamp(1.4rem, min(1.05rem + 1.4vw, 4vh), 2.2rem); }
+      .hero-apresentacao { margin-top: 1.25rem; }
+    }
+    @media (min-width: 900px) and (max-height: 820px) {
+      .hero { padding-top: 2rem; }
+      .hero-nome { margin-top: .75rem; }
+      .hero-chamada { margin-top: 1rem; }
+      .hero-apresentacao { font-size: 1rem; }
+      .hero-acoes { margin-top: 1.5rem; }
+    }
+
+    /* Composição visual da abertura */
+    .hero-visual {
+      position: relative; width: 100%; max-width: 540px; margin-inline: auto;
+      padding: 0 var(--desloc) var(--desloc) 0;
+    }
+    .hv-principal {
+      position: relative; z-index: 1;
+      width: 80%; margin: 0 0 15% auto; aspect-ratio: 4 / 5;
+      border: var(--borda); border-radius: clamp(14px, 2vw, 22px);
+      overflow: hidden; background: var(--petroleo);
+      box-shadow: var(--desloc) var(--desloc) 0 var(--tinta);
+      container-type: inline-size;
+    }
+    .hv-peca {
+      position: absolute; z-index: 2; left: 0; bottom: var(--desloc);
+      width: 58%; aspect-ratio: 16 / 9;
+      border: var(--borda); border-radius: 12px;
+      overflow: hidden; background: var(--tinta);
+      box-shadow: 8px 8px 0 var(--ambar);
+      container-type: inline-size;
+    }
+    .hv-selo {
+      position: absolute; z-index: 3; top: 6%; left: 6%;
+      width: clamp(78px, 9vw, 108px); aspect-ratio: 1;
+      display: grid; place-items: center;
+      border: var(--borda); border-radius: 50%;
+      background: var(--ambar); color: var(--tinta);
+    }
+    .selo-anel { position: absolute; inset: 0; width: 100%; height: 100%; }
+    .selo-anel text { font-family: var(--fonte-texto); font-size: 10.5px; font-weight: 700; letter-spacing: .08em; fill: currentColor; }
+    .selo-centro { width: 30%; height: auto; }
+
+    .poster {
+      position: absolute; inset: 0;
+      display: flex; flex-direction: column; gap: 4cqi;
+      padding: 8cqi 8cqi 30cqi;
+      color: var(--claro);
+      background:
+        radial-gradient(90% 60% at 100% 0%, rgba(233, 162, 59, .32) 0%, rgba(233, 162, 59, 0) 60%),
+        radial-gradient(80% 60% at 0% 100%, rgba(0, 0, 0, .28) 0%, rgba(0, 0, 0, 0) 70%),
+        var(--petroleo);
+    }
+    .poster-topo {
+      align-self: flex-end; text-align: right;
+      font-size: max(.68rem, 3.3cqi); font-weight: 600; line-height: 1.3;
+      letter-spacing: .14em; text-transform: uppercase; opacity: .85;
+    }
+    .poster-palavras {
+      display: flex; flex-direction: column; margin-block: auto;
+      font-family: var(--fonte-titulo); font-weight: 800;
+      font-size: 13.5cqi; line-height: .94; letter-spacing: -.045em;
+    }
+    .poster-palavras span:nth-child(3) { color: var(--ambar); padding-left: 9cqi; }
+    .poster-base {
+      position: absolute; right: 8cqi; bottom: 7cqi; min-width: 38%;
+      padding-top: 3cqi; border-top: 1px solid rgba(246, 242, 234, .35); text-align: right;
+      font-size: max(.72rem, 3.3cqi); font-weight: 500; line-height: 1.3;
+    }
+
+    .peca-reserva {
+      position: absolute; inset: 0;
+      display: flex; align-items: center; gap: 6cqi; padding: 0 8cqi;
+      color: var(--claro);
+      background:
+        radial-gradient(85% 95% at 100% 100%, rgba(14, 90, 87, .95) 0%, rgba(14, 90, 87, 0) 70%),
+        var(--tinta);
+    }
+    .peca-play {
+      flex: none; display: grid; place-items: center;
+      width: 21cqi; aspect-ratio: 1; border-radius: 50%;
+      background: var(--ambar); color: var(--tinta);
+    }
+    .peca-play svg { width: 42%; height: auto; margin-left: 8%; }
+    .peca-texto { display: grid; gap: 1.5cqi; }
+    .peca-texto strong { font-family: var(--fonte-titulo); font-size: 11cqi; font-weight: 800; line-height: .92; letter-spacing: -.035em; }
+    .peca-texto span { font-size: max(.68rem, 5cqi); line-height: 1.2; opacity: .8; }
+
+    /* Retrato no painel verde: a foto fica por trás das palavras, tingida de verde.
+       As palavras descem para a altura da camiseta, onde a leitura é melhor. */
+    .hv-principal > img { object-position: 50% 0%; mix-blend-mode: luminosity; }
+    .hv-principal.is-carregada > img { opacity: .92; }
+    .hv-principal.is-carregada > .poster {
+      visibility: visible; z-index: 2;
+      background:
+        radial-gradient(80% 45% at 100% 0%, rgba(233, 162, 59, .2) 0%, rgba(233, 162, 59, 0) 70%),
+        linear-gradient(180deg, rgba(10, 67, 65, 0) 40%, rgba(10, 67, 65, .5) 62%, rgba(10, 67, 65, .82) 100%);
+    }
+    .hv-principal.is-carregada .poster-topo { visibility: hidden; }
+    .hv-principal.is-carregada .poster-palavras { margin-block: auto 0; text-shadow: 0 2px 18px rgba(0, 0, 0, .35); }
+
+    /* ============================================================
+       4. Seções
+       ============================================================ */
+    .secao { padding-block: var(--secao); scroll-margin-top: var(--header-h); }
+    .secao-cabecalho { display: grid; gap: 1.25rem 3rem; margin-bottom: clamp(2.5rem, 5vw, 4.5rem); }
+    .secao-titulo { margin-top: 1rem; font-size: clamp(2.3rem, 1.35rem + 3.6vw, 4.4rem); line-height: .98; letter-spacing: -.035em; }
+    .secao-intro { max-width: 36rem; color: var(--tinta-2); font-size: clamp(1.05rem, 1rem + .25vw, 1.2rem); }
+    @media (min-width: 900px) {
+      .secao-cabecalho { grid-template-columns: minmax(0, 1.25fr) minmax(0, .75fr); align-items: end; }
+    }
+
+    /* Áreas de atuação */
+    .areas-grid { display: grid; gap: clamp(1rem, 2vw, 1.5rem); margin: 0; padding: 0; list-style: none; }
+    .area-card {
+      display: grid; gap: 1.25rem;
+      padding: clamp(1.5rem, 3vw, 2.25rem);
+      background: var(--papel); border: var(--borda); border-radius: var(--raio);
+      transition: border-color .2s ease, transform .2s ease;
+    }
+    .area-card:hover { border-color: var(--petroleo); }
+    @media (prefers-reduced-motion: no-preference) { .area-card:hover { transform: translateY(-3px); } }
+    .area-num {
+      display: grid; place-items: center; width: 48px; height: 48px; border-radius: 12px;
+      background: var(--tinta); color: var(--ambar);
+      font-family: var(--fonte-titulo); font-size: 1.15rem; font-weight: 800;
+    }
+    .area-conteudo { display: flex; flex-direction: column; gap: .85rem; }
+    .area-card h3 { font-size: clamp(1.45rem, 1.2rem + .8vw, 1.85rem); line-height: 1.08; letter-spacing: -.03em; }
+    .area-card p { color: var(--tinta-2); }
+    .tags { display: flex; flex-wrap: wrap; gap: .45rem; margin: auto 0 0; padding: .4rem 0 0; list-style: none; }
+    .tags li {
+      padding: .28rem .75rem; border-radius: 999px;
+      background: var(--petroleo-claro); color: var(--petroleo-escuro);
+      font-size: .85rem; font-weight: 500; line-height: 1.4;
+    }
+    @media (min-width: 640px) and (max-width: 959px) {
+      .area-card { grid-template-columns: 48px minmax(0, 1fr); column-gap: 1.75rem; }
+    }
+    @media (min-width: 960px) {
+      .areas-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .area-card { grid-template-rows: auto 1fr; }
+    }
+
+    /* Projetos */
+    .secao-projetos { background: var(--bg-fundo); border-block: 1px solid var(--tinta); }
+
+    .case-capa {
+      position: relative; aspect-ratio: 16 / 9;
+      border: var(--borda); border-radius: var(--raio);
+      overflow: hidden; background: var(--tinta);
+      container-type: inline-size;
+    }
+    .case-destaque .case-capa { box-shadow: var(--desloc) var(--desloc) 0 var(--ambar); }
+    @media (prefers-reduced-motion: no-preference) {
+      .case-capa > img { transition: opacity .45s ease, transform .8s cubic-bezier(.2, .7, .2, 1); }
+      .case-capa:hover > img { transform: scale(1.025); }
+    }
+
+    .capa-canaa {
+      position: absolute; inset: 0;
+      display: flex; flex-direction: column; justify-content: space-between;
+      padding: 5cqi; color: var(--claro);
+      background:
+        radial-gradient(60% 85% at 100% 100%, rgba(14, 90, 87, .95) 0%, rgba(14, 90, 87, 0) 70%),
+        radial-gradient(45% 55% at 0% 0%, rgba(233, 162, 59, .22) 0%, rgba(233, 162, 59, 0) 70%),
+        var(--tinta);
+      background:
+        radial-gradient(60% 85% at 100% 100%, rgba(14, 90, 87, .95) 0%, rgba(14, 90, 87, 0) 70%),
+        radial-gradient(45% 55% at 0% 0%, rgba(233, 162, 59, .22) 0%, rgba(233, 162, 59, 0) 70%),
+        linear-gradient(rgba(246, 242, 234, .05) 1px, transparent 1px) 0 0 / 6.25cqi 6.25cqi,
+        linear-gradient(90deg, rgba(246, 242, 234, .05) 1px, transparent 1px) 0 0 / 6.25cqi 6.25cqi,
+        var(--tinta);
+    }
+    .capa-topo { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; }
+    .capa-rotulo {
+      padding: .45em 1em; border: 1px solid rgba(246, 242, 234, .5); border-radius: 999px;
+      font-size: max(.68rem, 1.5cqi); font-weight: 700; line-height: 1.2;
+      letter-spacing: .16em; text-transform: uppercase;
+    }
+    .capa-play {
+      display: grid; place-items: center; flex: none;
+      width: 11cqi; aspect-ratio: 1; border-radius: 50%;
+      background: var(--ambar); color: var(--tinta);
+    }
+    .capa-play svg { width: 40%; height: auto; margin-left: 8%; }
+    .capa-nome { display: block; font-family: var(--fonte-titulo); font-size: 13cqi; font-weight: 800; line-height: .88; letter-spacing: -.05em; }
+    .capa-temas { display: block; margin-top: 2cqi; font-size: max(.75rem, 1.8cqi); line-height: 1.3; opacity: .85; }
+    @container (min-width: 700px) {
+      .capa-base { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; }
+      .capa-temas { margin: 0; text-align: right; }
+    }
+
+    .case-corpo { display: grid; gap: 2.25rem; margin-top: clamp(2.25rem, 4vw, 3.25rem); }
+    @media (min-width: 900px) {
+      .case-corpo { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2.5rem, 5vw, 5rem); }
+    }
+    .case-meta {
+      display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .75rem;
+      font-size: .8rem; font-weight: 700; line-height: 1.3;
+      letter-spacing: .14em; text-transform: uppercase; color: var(--petroleo);
+    }
+    .case-num {
+      display: inline-grid; place-items: center; min-width: 2.2rem; height: 1.6rem; padding-inline: .4rem;
+      border: 1px solid var(--tinta); border-radius: 999px;
+      color: var(--tinta); font-family: var(--fonte-titulo); letter-spacing: 0;
+    }
+    .case-titulo { margin-top: .9rem; font-size: clamp(2.6rem, 1.4rem + 4.4vw, 5.4rem); line-height: .92; letter-spacing: -.045em; }
+    .case-resumo { margin-top: 1rem; max-width: 28rem; color: var(--tinta-2); font-size: clamp(1.08rem, 1rem + .35vw, 1.25rem); }
+    .link-seta {
+      display: inline-flex; align-items: center; gap: .5rem; margin-top: 1.5rem;
+      color: var(--petroleo); font-weight: 600;
+      text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px;
+    }
+    .link-seta svg { width: 18px; height: 18px; transition: transform .2s ease; }
+    .link-seta:hover { color: var(--petroleo-escuro); text-decoration-color: var(--ambar); }
+    .link-seta:hover svg { transform: translate(2px, -2px); }
+
+    .case-fatos { margin: 0; border-top: 1.5px solid var(--tinta); }
+    .case-fatos > div { display: grid; gap: .35rem; padding-block: 1.2rem; border-bottom: 1px solid var(--linha); }
+    .case-fatos dt { font-family: var(--fonte-titulo); font-size: 1.1rem; font-weight: 700; letter-spacing: -.01em; }
+    .case-fatos dd { margin: 0; color: var(--tinta-2); }
+    @media (min-width: 640px) {
+      .case-destaque .case-fatos > div { grid-template-columns: 11rem minmax(0, 1fr); gap: 1.5rem; }
+    }
+    .lista-entregas { display: flex; flex-wrap: wrap; gap: .5rem; margin: .15rem 0 0; padding: 0; list-style: none; }
+    .lista-entregas li {
+      padding: .28rem .8rem; border: 1px solid var(--tinta); border-radius: 999px;
+      background: var(--papel); color: var(--tinta); font-size: .9rem; line-height: 1.4;
+    }
+
+    .case-galeria { margin-top: clamp(2.25rem, 4vw, 3.25rem); }
+    .case-galeria:not(:has(.is-carregada)) { display: none; }
+    .miniaturas-rotulo {
+      margin-bottom: 1rem; color: var(--tinta-2);
+      font-size: .8rem; font-weight: 600; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .miniaturas-rotulo span { font-weight: 500; letter-spacing: .04em; text-transform: none; }
+    .case-miniaturas { display: grid; gap: clamp(1rem, 2vw, 1.5rem); }
+    @media (min-width: 560px) { .case-miniaturas { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+    .miniatura {
+      display: block; aspect-ratio: 16 / 9;
+      border: var(--borda); border-radius: 12px; overflow: hidden; background: var(--tinta);
+      box-shadow: 4px 4px 0 var(--tinta);
+      transition: transform .18s ease, box-shadow .18s ease;
+    }
+    .miniatura:not(.is-carregada) { display: none; }
+    .miniatura-play {
+      position: absolute; z-index: 2; right: .6rem; bottom: .6rem;
+      display: grid; place-items: center; width: 2.4rem; aspect-ratio: 1;
+      border: var(--borda); border-radius: 50%;
+      background: var(--ambar); color: var(--tinta);
+      opacity: 0; transition: opacity .18s ease;
+    }
+    .miniatura-play svg { width: 42%; margin-left: 8%; }
+    .miniatura:hover .miniatura-play, .miniatura:focus-visible .miniatura-play { opacity: 1; }
+    .miniatura:hover { box-shadow: 6px 6px 0 var(--ambar); }
+    @media (prefers-reduced-motion: no-preference) {
+      .miniatura:hover { transform: translate(-2px, -2px); }
+    }
+    @media (hover: none) { .miniatura-play { opacity: 1; } }
+
+    /* Cases menores (alternam com o case em destaque) */
+    .cases-menores { display: grid; gap: clamp(3rem, 6vw, 4rem) clamp(1.5rem, 4vw, 3.5rem); margin-top: clamp(4.5rem, 9vw, 7.5rem); }
+    @media (min-width: 760px) {
+      .cases-menores { grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; }
+      .cases-menores > :nth-child(even) { margin-top: clamp(2rem, 7vw, 6rem); }
+    }
+    .case-capa--menor { aspect-ratio: 4 / 3; }
+    .capa-simples {
+      position: absolute; inset: 0; display: flex; align-items: flex-end; padding: 7cqi;
+      background:
+        radial-gradient(70% 70% at 100% 0%, rgba(233, 162, 59, .25) 0%, rgba(233, 162, 59, 0) 70%),
+        var(--petroleo-claro);
+      color: var(--petroleo-escuro);
+      font-family: var(--fonte-titulo); font-size: 10cqi; font-weight: 800; line-height: .92; letter-spacing: -.04em;
+    }
+    .case-menor .case-meta { margin-top: 1.5rem; }
+    .case-titulo--menor { font-size: clamp(1.9rem, 1.4rem + 1.8vw, 2.75rem); line-height: 1; letter-spacing: -.035em; }
+    .case-fatos--compacto { margin-top: 1.5rem; }
+    .case-fatos--compacto > div { padding-block: .9rem; }
+    .case-fatos--compacto dt { font-size: 1rem; }
+
+    /* Modo rascunho: cases ainda não aprovados ficam fora do site publicado. */
+    html:not(.modo-rascunho) [data-rascunho] { display: none; }
+    html:not(.modo-rascunho) .cases-menores:not(:has(> :not([data-rascunho]))) { display: none; }
+    .modo-rascunho [data-rascunho] { outline: 2px dashed var(--ambar); outline-offset: 12px; border-radius: 4px; }
+    .modo-rascunho [data-rascunho]::before {
+      content: "Rascunho · não aparece no site publicado";
+      display: inline-block; margin-bottom: .9rem; padding: .25rem .7rem; border-radius: 999px;
+      background: var(--ambar); color: var(--tinta); font-size: .78rem; font-weight: 700;
+    }
+    .modo-rascunho body::after {
+      content: "Modo rascunho ativo";
+      position: fixed; right: 12px; bottom: 12px; z-index: 60;
+      padding: .45rem .8rem; border: var(--borda); border-radius: 10px;
+      background: var(--ambar); color: var(--tinta); font-size: .8rem; font-weight: 700;
+    }
+
+    /* Trabalhos para parlamentares (seção escura, a "sala de projeção" do portfólio) */
+    .secao-videos { --foco: var(--ambar); background: var(--tinta); color: var(--claro); }
+    .secao-videos .secao-intro { color: rgba(246, 242, 234, .8); }
+    .secao-videos .destaque {
+      color: var(--ambar);
+      background: linear-gradient(transparent 62%, rgba(14, 90, 87, .95) 62%, rgba(14, 90, 87, .95) 92%, transparent 92%);
+    }
+    html:not(.modo-rascunho) #parlamentares:not(:has(.video-card:not([data-rascunho]), .arquivo-lista li)) { display: none; }
+    html:not(.modo-rascunho):not(:has(#parlamentares .video-card:not([data-rascunho]), #parlamentares .arquivo-lista li)) .nav-lista li:has(> a[href="#parlamentares"]) { display: none; }
+
+    .cliente {
+      display: grid; gap: 1.75rem 3rem;
+      margin-bottom: clamp(2.5rem, 5vw, 3.5rem); padding-block: clamp(1.75rem, 3.5vw, 2.5rem);
+      border-block: 1px solid rgba(246, 242, 234, .22);
+    }
+    @media (min-width: 900px) { .cliente { grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); align-items: end; } }
+    .cliente-nome { margin-top: .5rem; color: #fff; font-size: clamp(2.2rem, 1.4rem + 3.2vw, 4rem); line-height: .95; letter-spacing: -.04em; }
+    .cliente-texto { margin-top: 1rem; max-width: 32rem; color: rgba(246, 242, 234, .8); }
+    .cliente-numeros { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.25rem 1.5rem; margin: 0; }
+    @media (min-width: 640px) { .cliente-numeros { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+    .cliente-numeros div { display: flex; flex-direction: column-reverse; justify-content: flex-end; gap: .3rem; padding-top: .8rem; border-top: 2px solid var(--ambar); }
+    .cliente-numeros dd { margin: 0; color: #fff; font-family: var(--fonte-titulo); font-size: clamp(2rem, 1.5rem + 2vw, 3rem); font-weight: 800; line-height: 1; letter-spacing: -.03em; }
+    .cliente-numeros dt { color: rgba(246, 242, 234, .75); font-size: .85rem; line-height: 1.3; }
+
+    /* Foto de bastidores ao lado do nome do deputado */
+    .cliente-foto { margin: 0 var(--desloc) var(--desloc) 0; }
+    .cliente-foto-quadro {
+      aspect-ratio: 1 / 1; overflow: hidden;
+      border: 1.5px solid var(--claro); border-radius: clamp(14px, 2vw, 20px);
+      background: var(--petroleo-escuro);
+      box-shadow: var(--desloc) var(--desloc) 0 var(--ambar);
+    }
+    .cliente-foto-quadro > img { object-position: 50% 22%; }
+    @media (min-width: 560px) and (max-width: 899px) { .cliente-foto-quadro { aspect-ratio: 4 / 3; } }
+    .cliente-foto figcaption { margin-top: calc(var(--desloc) + .75rem); color: rgba(246, 242, 234, .72); font-size: .85rem; line-height: 1.4; }
+    @media (min-width: 900px) {
+      .cliente:has(> .cliente-foto) {
+        grid-template-columns: minmax(0, .7fr) minmax(0, 1.3fr);
+        grid-template-areas: "foto cabeca" "foto numeros";
+        align-items: start; column-gap: clamp(2.5rem, 5vw, 4.5rem);
+      }
+      .cliente > .cliente-foto { grid-area: foto; }
+      .cliente:has(> .cliente-foto) > .cliente-cabeca { grid-area: cabeca; align-self: end; }
+      .cliente:has(> .cliente-foto) > .cliente-numeros { grid-area: numeros; }
+      .cliente-foto-quadro { aspect-ratio: 4 / 5; }
+    }
+
+    /* Um bloco por parlamentar */
+    .parlamentar + .parlamentar { margin-top: clamp(4.5rem, 9vw, 7rem); }
+    .cliente-foto--paisagem .cliente-foto-quadro { aspect-ratio: 4 / 3; }
+    .cliente-foto--paisagem .cliente-foto-quadro > img { object-position: 50% 45%; }
+    .arquivo--aberto { margin-top: 0; }
+    @media (min-width: 900px) {
+      .cliente--invertido:has(> .cliente-foto) {
+        grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr);
+        grid-template-areas: "cabeca foto";
+        align-items: center;
+      }
+      .cliente--invertido:has(> .cliente-foto) > .cliente-cabeca { align-self: center; }
+    }
+    .bloco-rotulo { margin-bottom: 1.25rem; color: rgba(246, 242, 234, .75); font-size: .8rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+
+    .videos-grade {
+      display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-flow: dense; align-items: start;
+      gap: clamp(2rem, 4vw, 3rem) clamp(.9rem, 2.5vw, 1.75rem);
+    }
+    .video-card--horizontal { grid-column: span 2; }
+    @media (min-width: 640px) {
+      .videos-grade { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+      .video-card--horizontal { grid-column: span 4; }
+      .video-card--vertical { grid-column: span 1; }
+    }
+    @media (min-width: 1000px) { .video-card--horizontal { grid-column: span 2; } }
+
+    .video-tela {
+      position: relative; display: block; overflow: hidden;
+      border: 1.5px solid rgba(246, 242, 234, .85); border-radius: var(--raio);
+      background: #0C1312; color: inherit; text-decoration: none;
+      container-type: inline-size;
+    }
+    .video-card--vertical .video-tela { aspect-ratio: 9 / 16; }
+    .video-card--horizontal .video-tela { aspect-ratio: 16 / 9; }
+    .video-gatilho { cursor: pointer; }
+    .video-gatilho::after {
+      content: ""; position: absolute; inset: 0; z-index: 1; pointer-events: none;
+      background: linear-gradient(transparent 55%, rgba(0, 0, 0, .35));
+    }
+    .video-reserva {
+      position: absolute; inset: 0;
+      background:
+        radial-gradient(80% 55% at 100% 0%, rgba(233, 162, 59, .28) 0%, rgba(233, 162, 59, 0) 60%),
+        radial-gradient(90% 70% at 0% 100%, rgba(14, 90, 87, .95) 0%, rgba(14, 90, 87, 0) 70%),
+        #10201E;
+    }
+    .video-play {
+      position: absolute; z-index: 2; left: 50%; top: 50%;
+      width: clamp(52px, 18cqi, 80px); aspect-ratio: 1;
+      display: grid; place-items: center;
+      border: 1.5px solid var(--tinta); border-radius: 50%;
+      background: var(--ambar); color: var(--tinta);
+      box-shadow: 0 10px 28px rgba(0, 0, 0, .4);
+      transform: translate(-50%, -50%);
+      transition: transform .2s ease;
+    }
+    .video-play svg { width: 40%; height: auto; margin-left: 8%; }
+    .video-gatilho:hover .video-play { transform: translate(-50%, -50%) scale(1.08); }
+    .video-player { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+    .video-erro {
+      position: absolute; inset: 0; display: grid; place-content: center; padding: 1rem;
+      background: #10201E; color: var(--claro); font-size: .9rem; text-align: center;
+    }
+
+    .video-info { margin-top: 1rem; }
+    .video-meta { font-size: .74rem; font-weight: 700; line-height: 1.4; letter-spacing: .12em; text-transform: uppercase; color: var(--ambar); }
+    .video-titulo { margin-top: .45rem; color: #fff; font-size: clamp(1.08rem, 1rem + .45vw, 1.35rem); line-height: 1.15; letter-spacing: -.02em; }
+    .video-card--horizontal .video-titulo { font-size: clamp(1.3rem, 1.1rem + .9vw, 1.9rem); }
+    .video-papel { display: flex; flex-wrap: wrap; gap: .35rem; margin: .75rem 0 0; padding: 0; list-style: none; }
+    .video-papel li {
+      padding: .18rem .6rem; border: 1px solid rgba(246, 242, 234, .35); border-radius: 999px;
+      color: rgba(246, 242, 234, .9); font-size: .78rem; line-height: 1.4;
+    }
+
+    /* Capas tipográficas dos destaques (links para o Instagram) */
+    .capa-reels {
+      display: flex; flex-direction: column; justify-content: space-between; gap: 4cqi;
+      padding: 8cqi; color: #fff; text-decoration: none;
+    }
+    .capa-reels--petroleo { background: radial-gradient(90% 60% at 100% 0%, rgba(233, 162, 59, .32) 0%, rgba(233, 162, 59, 0) 60%), var(--petroleo); }
+    .capa-reels--ambar { background: radial-gradient(90% 60% at 0% 100%, rgba(255, 255, 255, .28) 0%, rgba(255, 255, 255, 0) 60%), var(--ambar); color: var(--tinta); }
+    .capa-reels--claro { background: radial-gradient(90% 60% at 100% 0%, rgba(233, 162, 59, .38) 0%, rgba(233, 162, 59, 0) 60%), var(--claro); color: var(--tinta); }
+    .capa-reels--grafite { background: radial-gradient(90% 70% at 0% 100%, rgba(14, 90, 87, .95) 0%, rgba(14, 90, 87, 0) 70%), #22302E; }
+    .capa-reels-topo {
+      display: flex; justify-content: space-between; align-items: center; gap: .5rem;
+      font-size: max(.68rem, 4.2cqi); font-weight: 700; line-height: 1.2; letter-spacing: .12em; text-transform: uppercase;
+    }
+    .capa-reels-topo svg { flex: none; width: max(16px, 9cqi); height: auto; }
+    .capa-reels-titulo { color: inherit; font-size: max(1.05rem, 12.5cqi); line-height: .96; letter-spacing: -.035em; }
+    .capa-reels-acao { display: inline-flex; align-items: center; gap: .4rem; font-size: max(.78rem, 4.6cqi); font-weight: 600; line-height: 1.2; }
+    .capa-reels-acao svg { width: 1.15em; height: 1.15em; transition: transform .2s ease; }
+    .capa-reels:hover .capa-reels-titulo { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+    .capa-reels:hover .capa-reels-acao svg { transform: translate(2px, -2px); }
+    .video-card > .video-papel { margin-top: 1rem; }
+    /* As medidas em cqi da capa usam a largura do cartão como referência. */
+    .video-card:has(> .capa-reels) { container-type: inline-size; }
+
+    /* Botões "Ver todos" e "Fotos no Flickr", e a lista completa */
+    .arquivo { margin-top: clamp(2.75rem, 5vw, 3.75rem); }
+    .arquivo-acoes { display: flex; flex-wrap: wrap; align-items: center; gap: 1rem 1.25rem; }
+    .arquivo-botao, .botao-flickr {
+      display: inline-flex; align-items: center; justify-content: center; gap: .7rem;
+      min-height: 54px; padding: .85rem 1.4rem;
+      border-radius: 12px;
+      font: 700 1.05rem/1.2 var(--fonte-texto);
+      transition: transform .18s ease, box-shadow .18s ease, background-color .18s ease, border-color .18s ease;
+    }
+    .arquivo-botao {
+      border: var(--borda);
+      background: var(--ambar); color: var(--tinta);
+      cursor: pointer;
+      box-shadow: 4px 4px 0 var(--claro);
+    }
+    .arquivo-botao[hidden] { display: none; }
+    .arquivo-botao svg, .botao-flickr svg { width: 20px; height: 20px; flex: none; transition: transform .2s ease; }
+    .arquivo-botao[aria-expanded="true"] svg { transform: rotate(180deg); }
+    .arquivo-botao-aberto, .arquivo-botao[aria-expanded="true"] .arquivo-botao-fechado { display: none; }
+    .arquivo-botao[aria-expanded="true"] .arquivo-botao-aberto { display: inline; }
+    .botao-flickr { border: 2px solid rgba(246, 242, 234, .55); color: var(--claro); text-decoration: none; }
+    .botao-flickr:hover { border-color: var(--claro); background: rgba(246, 242, 234, .08); }
+    .botao-flickr .botao-flickr-seta { width: 18px; height: 18px; color: var(--ambar); }
+    @media (max-width: 559px) { .arquivo-acoes > * { flex: 1 1 100%; } }
+    @media (prefers-reduced-motion: no-preference) {
+      .arquivo-botao:hover { transform: translate(-2px, -2px); box-shadow: 6px 6px 0 var(--claro); }
+      .arquivo-botao:active { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--claro); }
+      .botao-flickr:hover .botao-flickr-seta { transform: translate(2px, -2px); }
+    }
+    .arquivo-corpo { margin-top: 2rem; }
+    .filtros { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.5rem; }
+    .filtros[hidden], .filtros button[hidden] { display: none; }
+    .filtros button {
+      display: inline-flex; align-items: center; gap: .45rem; min-height: 40px; padding: .45rem .95rem;
+      border: 1px solid rgba(246, 242, 234, .4); border-radius: 999px;
+      background: transparent; color: var(--claro);
+      font: 500 .92rem/1 var(--fonte-texto); cursor: pointer;
+    }
+    .filtros button span { font-size: .78rem; opacity: .75; }
+    .filtros button:hover { border-color: var(--claro); }
+    .filtros button[aria-pressed="true"] { background: var(--claro); border-color: var(--claro); color: var(--tinta); }
+    .arquivo-lista { margin: 0; padding: 0; list-style: none; border-top: 1px solid rgba(246, 242, 234, .3); }
+    .arquivo-item {
+      display: grid; grid-template-columns: minmax(0, 1fr) 20px; align-items: center; gap: .4rem 1rem;
+      padding: 1rem .1rem; border-bottom: 1px solid rgba(246, 242, 234, .16);
+      color: var(--claro); text-decoration: none;
+    }
+    .arquivo-titulo { color: #fff; font-family: var(--fonte-titulo); font-size: 1.08rem; font-weight: 600; line-height: 1.25; }
+    .arquivo-detalhes {
+      grid-column: 1; display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .8rem;
+      color: rgba(246, 242, 234, .75); font-size: .85rem; line-height: 1.35;
+    }
+    .arquivo-formato {
+      padding: .12rem .55rem; border: 1px solid rgba(233, 162, 59, .7); border-radius: 999px;
+      color: var(--ambar); font-size: .72rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase;
+    }
+    .arquivo-seta { grid-column: 2; grid-row: 1 / span 2; width: 20px; height: 20px; color: var(--ambar); transition: transform .2s ease; }
+    .arquivo-item:hover .arquivo-titulo { text-decoration: underline; text-decoration-color: var(--ambar); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    .arquivo-item:hover .arquivo-seta { transform: translate(2px, -2px); }
+    @media (min-width: 860px) {
+      .arquivo-item { grid-template-columns: minmax(0, 1fr) 7.5rem 3.25rem minmax(0, 16rem) 20px; gap: 1.5rem; padding-block: .95rem; }
+      .arquivo-detalhes { display: contents; }
+      .arquivo-formato { justify-self: start; }
+      .arquivo-seta { grid-column: auto; grid-row: auto; }
+      .arquivo-ano, .arquivo-papel { color: rgba(246, 242, 234, .75); font-size: .9rem; }
+    }
+
+    /* Trabalhos para igreja (seção clara, com a mesma estrutura dos parlamentares) */
+    .secao-igreja { background: var(--bg-fundo); border-bottom: 1px solid var(--tinta); }
+    html:not(.modo-rascunho) #igreja:not(:has(.arquivo-lista li)) { display: none; }
+    html:not(.modo-rascunho):not(:has(#igreja .arquivo-lista li)) .nav-lista li:has(> a[href="#igreja"]) { display: none; }
+    .igreja + .igreja { margin-top: clamp(4.5rem, 9vw, 7rem); }
+    .secao-igreja .cliente {
+      margin-right: var(--desloc);
+      padding: clamp(1.5rem, 4vw, 2.75rem);
+      border: var(--borda); border-radius: clamp(14px, 2vw, 20px);
+      background: var(--papel);
+      box-shadow: var(--desloc) var(--desloc) 0 var(--ambar);
+    }
+    .secao-igreja .video-meta { color: var(--petroleo); }
+    .secao-igreja .cliente-nome { color: var(--tinta); }
+    .secao-igreja .cliente-texto { color: var(--tinta-2); }
+    .secao-igreja .cliente-numeros div { border-top-color: var(--petroleo); }
+    .secao-igreja .cliente-numeros dd { color: var(--tinta); }
+    .secao-igreja .cliente-numeros dt { color: var(--tinta-2); }
+    @media (min-width: 640px) { .cliente-numeros--dois { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+    .secao-igreja .bloco-rotulo { color: var(--tinta-2); }
+    .secao-igreja .arquivo-lista { border-top-color: var(--tinta); }
+    .secao-igreja .arquivo-item { border-bottom-color: var(--linha); color: var(--tinta); }
+    .secao-igreja .arquivo-titulo { color: var(--tinta); }
+    .secao-igreja .arquivo-detalhes, .secao-igreja .arquivo-ano, .secao-igreja .arquivo-papel { color: var(--tinta-2); }
+    .secao-igreja .arquivo-formato { border-color: var(--petroleo); color: var(--petroleo); }
+    .secao-igreja .arquivo-seta { color: var(--petroleo); }
+
+    /* Seções azuis (Coordenação e Êxodo Quadros): fundo, título, galeria, legenda e texto */
+    .secao-azul {
+      --azul-profundo: #0E1A2B;
+      --azul-claro: #9EC1E8;
+      --foco: var(--azul-claro);
+      background:
+        radial-gradient(60% 45% at 100% 0%, rgba(158, 193, 232, .12) 0%, rgba(158, 193, 232, 0) 70%),
+        var(--azul-profundo);
+      color: var(--claro);
+    }
+    .secao-azul .sobrelinha { color: var(--azul-claro); }
+    .secao-azul .sobrelinha::before { background: var(--azul-claro); }
+    .secao-azul .secao-titulo { max-width: 14em; color: #fff; }
+    .secao-azul .destaque {
+      color: var(--azul-claro);
+      background: linear-gradient(transparent 62%, rgba(158, 193, 232, .2) 62%, rgba(158, 193, 232, .2) 92%, transparent 92%);
+    }
+    .galeria-cabeca { margin-bottom: clamp(2.5rem, 5vw, 4rem); }
+    .galeria { margin: 0; }
+    .galeria figcaption {
+      display: flex; align-items: center; gap: .75rem;
+      margin-top: 1.1rem; color: rgba(246, 242, 234, .72); font-size: .88rem; line-height: 1.4;
+    }
+    .galeria figcaption::before { content: ""; flex: none; width: 28px; height: 1px; background: var(--azul-claro); }
+    .galeria-foto {
+      overflow: hidden;
+      border: 1px solid rgba(158, 193, 232, .28); border-radius: var(--raio);
+      background: #16243A;
+    }
+    .galeria-foto > img { object-position: var(--enquadre, 50% 50%); }
+    .galeria-texto {
+      max-width: 50rem; margin-top: clamp(2.5rem, 5vw, 3.75rem); padding-top: clamp(1.5rem, 3vw, 2rem);
+      border-top: 1px solid rgba(158, 193, 232, .25);
+      color: rgba(246, 242, 234, .9); font-size: clamp(1.12rem, 1rem + .55vw, 1.45rem); line-height: 1.55;
+    }
+    .galeria-texto strong { color: #fff; font-weight: 600; }
+
+    /* Galeria da coordenação: mosaico com uma foto principal */
+    .coord-grade { display: grid; gap: clamp(.75rem, 1.4vw, 1rem); margin: 0; padding: 0; list-style: none; }
+    .coord-foto { aspect-ratio: 4 / 3; }
+    .coord-foto--paisagem { aspect-ratio: 3 / 2; }
+    .coord-foto--retrato { aspect-ratio: 4 / 5; }
+    @media (min-width: 600px) and (max-width: 899px) {
+      .coord-grade { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .coord-foto--principal, .coord-foto--larga { grid-column: span 2; }
+      .coord-foto--retrato { aspect-ratio: 3 / 4; }
+      .coord-foto--larga { aspect-ratio: 16 / 7; }
+      /* Fotos que dividem a linha ficam com a mesma altura da vizinha */
+      .coord-foto--paisagem:not(.coord-foto--principal):not(.coord-foto--larga) { aspect-ratio: 4 / 3; }
+    }
+    @media (min-width: 900px) {
+      .coord-grade { grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: clamp(150px, 17vw, 250px); }
+      .coord-foto { aspect-ratio: auto; }
+      .coord-foto--principal { grid-column: span 3; grid-row: span 2; }
+      .coord-foto--retrato { grid-row: span 2; }
+      .coord-foto--larga { grid-column: span 2; }
+    }
+
+    /* Galeria da Êxodo Quadros: em cada linha as fotos têm a mesma altura e quase não são cortadas,
+       para preservar rostos e quadros. --r é a proporção da foto (largura ÷ altura). */
+    .exodo-galeria { display: grid; gap: clamp(.75rem, 1.4vw, 1rem); }
+    .exodo-linha { display: flex; gap: clamp(.75rem, 1.4vw, 1rem); }
+    .exodo-foto { flex: var(--r) 1 0; min-width: 0; aspect-ratio: var(--r); }
+    .exodo-painel { margin: clamp(.75rem, 2vw, 1.5rem) 0 0; }
+    .exodo-painel-link { display: block; aspect-ratio: 1672 / 941; background: #F7F8FA; color: inherit; cursor: zoom-in; }
+    .exodo-painel-link > img { object-fit: contain; }
+    .exodo-ampliar-selo {
+      position: absolute; z-index: 2; right: clamp(.5rem, 1.5vw, 1rem); bottom: clamp(.5rem, 1.5vw, 1rem);
+      display: inline-flex; align-items: center; gap: .45rem; padding: .5rem .85rem;
+      border: 1px solid rgba(158, 193, 232, .5); border-radius: 999px;
+      background: rgba(14, 26, 43, .9); color: #fff;
+      font-size: .82rem; font-weight: 600; line-height: 1;
+    }
+    .exodo-ampliar-selo svg { width: 16px; height: 16px; flex: none; }
+    .exodo-painel-link:hover .exodo-ampliar-selo { background: var(--azul-profundo); border-color: var(--azul-claro); }
+    @media (max-width: 599px) {
+      .exodo-linha { flex-direction: column; }
+      .exodo-foto { flex: none; aspect-ratio: var(--r-celular, var(--r)); }
+    }
+
+    /* Imagem ampliada (abre ao clicar no painel de anúncios) */
+    .ampliar {
+      width: min(96vw, 1720px); max-width: none; max-height: 92vh; margin: auto; padding: 0;
+      border: 1px solid rgba(158, 193, 232, .4); border-radius: var(--raio);
+      background: #0E1A2B; color: var(--claro); overflow: hidden;
+    }
+    .ampliar::backdrop { background: rgba(6, 10, 18, .82); }
+    .ampliar-barra {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      padding: .55rem .55rem .55rem 1.1rem; border-bottom: 1px solid rgba(158, 193, 232, .25);
+      font-size: .9rem; font-weight: 600;
+    }
+    .ampliar-fechar {
+      display: inline-flex; align-items: center; gap: .5rem; min-height: 44px; padding: 0 1rem;
+      border: 1px solid rgba(158, 193, 232, .45); border-radius: 10px;
+      background: transparent; color: #fff; font: 600 .95rem/1 var(--fonte-texto); cursor: pointer;
+    }
+    .ampliar-fechar:hover { border-color: var(--azul-claro); background: rgba(158, 193, 232, .1); }
+    .ampliar-area { max-height: calc(92vh - 60px); overflow: auto; overscroll-behavior: contain; background: #F7F8FA; }
+    .ampliar-area img { display: block; width: 100%; height: auto; }
+    /* Em telas menores a imagem fica larga o bastante para ler os nomes; arraste para os lados. */
+    .ampliar-dica { display: none; margin-top: .15rem; color: rgba(246, 242, 234, .7); font-size: .8rem; font-weight: 400; }
+    @media (max-width: 1099px) {
+      .ampliar-area img { min-width: 1200px; }
+      .ampliar-dica { display: block; }
+    }
+
+    /* Contato */
+    .contato-cartao {
+      --foco: var(--ambar);
+      display: grid; gap: clamp(2rem, 5vw, 4rem);
+      padding: clamp(1.75rem, 5vw, 4.5rem);
+      border: var(--borda); border-radius: clamp(18px, 3vw, 28px);
+      background:
+        radial-gradient(70% 85% at 100% 0%, rgba(233, 162, 59, .2) 0%, rgba(233, 162, 59, 0) 60%),
+        var(--petroleo);
+      color: var(--claro);
+      box-shadow: var(--desloc) var(--desloc) 0 var(--tinta);
+    }
+    @media (min-width: 900px) {
+      .contato-cartao:has(.link-real:not([href=""]):not([href="#"])) {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, .9fr); align-items: end;
+      }
+    }
+    .contato-titulo {
+      margin-top: 1.1rem; color: #fff;
+      font-size: clamp(2.2rem, 1.2rem + 5.4vw, 6rem); line-height: .92; letter-spacing: -.045em;
+    }
+    .contato-q { color: var(--ambar); }
+
+    /* Foto no cartão de contato: em cima no celular, coluna da esquerda no computador */
+    .contato-foto {
+      margin: 0 var(--desloc) var(--desloc) 0; aspect-ratio: 4 / 3; overflow: hidden;
+      border: var(--borda); border-radius: clamp(14px, 2vw, 20px);
+      background: var(--petroleo-escuro);
+      box-shadow: var(--desloc) var(--desloc) 0 var(--ambar);
+    }
+    .contato-foto > img { object-position: 49% 40%; }
+    @media (min-width: 900px) {
+      #contato .contato-cartao:has(> .contato-foto) {
+        grid-template-columns: minmax(0, .78fr) minmax(0, 1.22fr);
+        grid-template-areas: "foto texto" "foto lista";
+        align-items: start; row-gap: clamp(2rem, 3.5vw, 3rem);
+      }
+      .contato-cartao > .contato-foto { grid-area: foto; aspect-ratio: auto; align-self: stretch; min-height: 28rem; }
+      .contato-cartao:has(> .contato-foto) > .contato-texto { grid-area: texto; }
+      .contato-cartao:has(> .contato-foto) > .contato-lista { grid-area: lista; }
+      .contato-cartao:has(> .contato-foto) .contato-titulo { font-size: clamp(2.6rem, 1rem + 3.6vw, 5rem); }
+    }
+    .contato-texto > p:not(.sobrelinha) { margin-top: 1.35rem; max-width: 30rem; color: rgba(246, 242, 234, .88); font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem); }
+    .contato-lista { margin: 0; padding: 0; list-style: none; border-top: 1px solid rgba(246, 242, 234, .32); }
+    .contato-lista li:has(> .link-real[href=""]), .contato-lista li:has(> .link-real[href="#"]) { display: none; }
+    .contato-lista:not(:has(.link-real:not([href=""]):not([href="#"]))) { display: none; }
+    .contato-link {
+      display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+      padding: 1.1rem .15rem; border-bottom: 1px solid rgba(246, 242, 234, .32);
+      color: #fff; text-decoration: none;
+      font-family: var(--fonte-titulo); font-size: clamp(1.3rem, 1.05rem + 1vw, 1.8rem); font-weight: 600; letter-spacing: -.02em;
+    }
+    .contato-link small { display: block; margin-top: .2rem; font-family: var(--fonte-texto); font-size: .85rem; font-weight: 400; letter-spacing: 0; color: rgba(246, 242, 234, .8); }
+    .contato-link svg { width: 26px; height: 26px; flex: none; color: var(--ambar); transition: transform .2s ease; }
+    .contato-link:hover { text-decoration: underline; text-decoration-color: var(--ambar); text-decoration-thickness: 2px; text-underline-offset: 6px; }
+    .contato-link:hover svg { transform: translate(3px, -3px); }
+
+    /* Rodapé */
+    .rodape { padding-block: 2rem; border-top: 1px solid var(--tinta); color: var(--tinta-2); font-size: .95rem; }
+    .rodape-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .75rem 2rem; }
+    .rodape a { display: inline-flex; align-items: center; gap: .4rem; font-weight: 600; color: var(--tinta); text-underline-offset: 4px; }
+    .rodape a svg { width: 16px; height: 16px; }
+
+    /* ============================================================
+       5. Movimento discreto (desligado com "reduzir movimento")
+       ============================================================ */
+    @media (prefers-reduced-motion: no-preference) {
+      .anima .revelar { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); }
+      .anima .revelar.is-visivel { opacity: 1; transform: none; }
+      .anima .revelar[data-atraso="1"] { transition-delay: .12s; }
+      .anima .revelar[data-atraso="2"] { transition-delay: .24s; }
+      /* Fotos das galerias azuis: entram em sequência e depois ficam paradas */
+      .anima .galeria-foto { opacity: 0; transform: translateY(20px); transition: opacity .7s ease, transform .7s cubic-bezier(.2, .7, .2, 1); }
+      .anima .galeria-foto.is-visivel { opacity: 1; transform: none; }
+      .hv-principal { animation: entrada .8s cubic-bezier(.2, .7, .2, 1) .1s both; }
+      .hv-peca { animation: entrada .8s cubic-bezier(.2, .7, .2, 1) .3s both; }
+      .hv-selo { animation: entrada .6s cubic-bezier(.2, .7, .2, 1) .45s both; }
+      .selo-anel { animation: selo-gira 2.6s cubic-bezier(.2, .7, .2, 1) .45s both; }
+    }
+    @keyframes entrada { from { opacity: 0; transform: translateY(18px); } to { opacity: 1; transform: none; } }
+    @keyframes selo-gira { from { transform: rotate(-150deg); } to { transform: rotate(0deg); } }
+  </style>
+</head>
+
+<body id="topo">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+  <!-- ============================================================
+       CABEÇALHO
+       ============================================================ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="marca" href="#sobre" aria-label="Eduardo Viegas, início">
+        <span class="marca-simbolo" aria-hidden="true">EV</span>
+        <span>Eduardo Viegas</span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">
+        <span class="nav-toggle-icone" aria-hidden="true"><span></span><span></span></span>
+        Menu
+      </button>
+
+      <nav id="menu-principal" class="site-nav" aria-label="Principal">
+        <ul class="nav-lista">
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#areas">Áreas de atuação</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#parlamentares">Parlamentares</a></li>
+          <li><a href="#igreja">Igreja</a></li>
+          <li><a class="nav-cta" href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="conteudo" tabindex="-1">
+
+    <!-- ============================================================
+         ABERTURA / SOBRE
+         ============================================================ -->
+    <section id="sobre" class="hero" aria-labelledby="sobre-titulo">
+      <div class="container hero-grid">
+        <div class="hero-texto">
+          <p class="sobrelinha">Marketing e comunicação</p>
+          <h1 id="sobre-titulo" class="hero-nome"><span>Eduardo</span> <span>Viegas</span></h1>
+          <p class="hero-chamada">Planejamento, coordenação de projetos e produção de conteúdo em <span class="destaque">Brasília</span>.</p>
+
+          <!-- EDITAR: texto de apresentação -->
+          <div class="hero-apresentacao">
+            <p>Sou profissional de marketing e trabalho com planejamento e produção de conteúdo. Gosto da coordenação dos projetos, do planejamento e, quando necessário, de colocar a ideia de pé: pensar no roteiro, gravar, editar e escolher a imagem que vai apresentar aquela história ao público.</p>
+            <p>Na <strong>Canaã Digital</strong>, meu canal no YouTube, faço isso contando histórias sobre marcas, negócios e cultura pop.</p>
+          </div>
+
+          <div class="hero-acoes">
+            <a class="botao botao-primario" href="#projetos">
+              Ver projetos
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </a>
+            <a class="botao botao-secundario" href="#contato">Vamos conversar</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <!-- SUBSTITUIR — RETRATO NO PAINEL VERDE
+               ./assets/eduardo-viegas.webp (vertical 4:5, 1040 × 1300 px). A foto aparece tingida de verde,
+               por trás de "Planejar. Coordenar. Produzir.". Deixe o rosto na metade de cima da foto:
+               as palavras ficam na metade de baixo. Sem o arquivo, o painel volta a ser só verde. -->
+          <figure class="midia hv-principal">
+            <div class="midia-reserva poster" aria-hidden="true">
+              <span class="poster-topo">Portfólio de<br>comunicação</span>
+              <span class="poster-palavras">
+                <span>Planejar.</span>
+                <span>Coordenar.</span>
+                <span>Produzir.</span>
+              </span>
+              <span class="poster-base">Brasília, DF</span>
+            </div>
+            <img src="./assets/eduardo-viegas.webp" alt="Retrato de Eduardo Viegas" width="1200" height="1500" fetchpriority="high" decoding="async">
+          </figure>
+
+          <!-- SUBSTITUIR — FOTO DE BASTIDORES NO CARTÃO MENOR
+               ./assets/eduardo-fotografando.webp (horizontal 16:9, 1280 × 720 px). Ajuste o alt se trocar a foto.
+               Sem o arquivo, aparece o cartão tipográfico da Canaã Digital. -->
+          <figure class="midia hv-peca">
+            <div class="midia-reserva peca-reserva" aria-hidden="true">
+              <span class="peca-play"><svg viewBox="0 0 24 24"><path d="M6 4.5v15L19 12z" fill="currentColor"/></svg></span>
+              <span class="peca-texto"><strong>Canaã<br>Digital</strong><span>no YouTube</span></span>
+            </div>
+            <img src="./assets/eduardo-fotografando.webp" alt="Eduardo Viegas fotografa um ambiente com o celular" width="1280" height="720" decoding="async">
+          </figure>
+
+          <div class="hv-selo" aria-hidden="true">
+            <svg class="selo-anel" viewBox="0 0 120 120">
+              <defs><path id="selo-caminho" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs>
+              <text><textPath href="#selo-caminho" textLength="274" lengthAdjust="spacing">ROTEIRO • GRAVAÇÃO • EDIÇÃO • CAPA •</textPath></text>
+            </svg>
+            <svg class="selo-centro" viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ÁREAS DE ATUAÇÃO
+         ============================================================ -->
+    <section id="areas" class="secao" aria-labelledby="areas-titulo">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <div>
+            <p class="sobrelinha">Áreas de atuação</p>
+            <h2 id="areas-titulo" class="secao-titulo">Do plano à <span class="destaque">entrega</span>.</h2>
+          </div>
+          <p class="secao-intro">Três frentes em que trabalho, separadas ou juntas, conforme o projeto pede.</p>
+        </header>
+
+        <!-- EDITAR: títulos, descrições e etiquetas das áreas -->
+        <ol class="areas-grid">
+          <li class="area-card revelar">
+            <span class="area-num" aria-hidden="true">01</span>
+            <div class="area-conteudo">
+              <h3>Planejamento de comunicação e conteúdo</h3>
+              <p>Defino objetivo, público e mensagem antes de produzir. Depois organizo o que vai para cada canal, em que formato e quando.</p>
+              <ul class="tags" aria-label="Exemplos">
+                <li>Objetivos e público</li>
+                <li>Calendário editorial</li>
+                <li>Pautas e formatos</li>
+              </ul>
+            </div>
+          </li>
+          <li class="area-card revelar" data-atraso="1">
+            <span class="area-num" aria-hidden="true">02</span>
+            <div class="area-conteudo">
+              <h3>Coordenação de projetos</h3>
+              <p>Acompanho o projeto do briefing à entrega: etapas, prazos, responsáveis e aprovações, para a ideia sair do papel no tempo combinado.</p>
+              <ul class="tags" aria-label="Exemplos">
+                <li>Briefing e escopo</li>
+                <li>Cronograma</li>
+                <li>Revisão e aprovação</li>
+              </ul>
+            </div>
+          </li>
+          <li class="area-card revelar" data-atraso="2">
+            <span class="area-num" aria-hidden="true">03</span>
+            <div class="area-conteudo">
+              <h3>Produção audiovisual</h3>
+              <p>Quando o projeto pede, coloco a ideia de pé: escrevo o roteiro, gravo, edito e escolho a imagem que vai apresentar a história.</p>
+              <ul class="tags" aria-label="Exemplos">
+                <li>Roteiro</li>
+                <li>Gravação e edição</li>
+                <li>Capa e thumbnail</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         COORDENAÇÃO DE PROJETOS DE MARKETING
+         ============================================================ -->
+    <!-- EDITAR — COORDENAÇÃO DE PROJETOS DE MARKETING
+         · Ordem: título, galeria e texto. A primeira foto da lista é a principal (maior).
+         · SUBSTITUIR — FOTOS em ./assets/coordenacao-*.webp. Para trocar uma foto, troque o src e o alt.
+           O enquadramento de cada uma fica em --enquadre (horizontal e vertical, em %): diminua o segundo
+           número para mostrar mais o alto da foto. Se um arquivo faltar, aquela foto some.
+         · Classes de tamanho: coord-foto--principal (a grande), coord-foto--retrato (vertical, ocupa duas
+           linhas no computador), coord-foto--larga (horizontal, ocupa duas colunas).
+         · As fotos surgem em sequência quando a galeria entra na tela; com "reduzir movimento" ligado,
+           aparecem paradas. -->
+    <section id="coordenacao" class="secao secao-azul" aria-labelledby="coordenacao-titulo">
+      <div class="container">
+        <div class="galeria-cabeca revelar">
+          <p class="sobrelinha">Bastidores</p>
+          <h2 id="coordenacao-titulo" class="secao-titulo">Coordenação de projetos de <span class="destaque">marketing</span>.</h2>
+        </div>
+
+        <figure class="galeria coord-galeria">
+          <ul class="coord-grade">
+            <li class="midia galeria-foto coord-foto coord-foto--principal coord-foto--paisagem" style="--enquadre: 50% 35%" data-sem-reserva>
+              <img src="./assets/coordenacao-equipe.webp" alt="Eduardo Viegas e mais quatro pessoas da equipe, de roupa preta, lado a lado diante de uma parede azul-escura" width="1600" height="1062" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto coord-foto--retrato" style="--enquadre: 35% 0%" data-sem-reserva>
+              <img src="./assets/coordenacao-estabilizador.webp" alt="Gravação com o celular num estabilizador de uma bandeja de bombons decorados" width="717" height="1280" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto coord-foto--retrato" style="--enquadre: 50% 5%" data-sem-reserva>
+              <img src="./assets/coordenacao-tripe.webp" alt="Gravação com o celular no tripé de um homem que lê um texto, sentado" width="1000" height="1499" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto coord-foto--larga coord-foto--paisagem" style="--enquadre: 50% 0%" data-sem-reserva>
+              <img src="./assets/coordenacao-plotter.webp" alt="Registro com o celular da impressão de um banner numa impressora de grande formato" width="1400" height="930" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto" style="--enquadre: 50% 30%" data-sem-reserva>
+              <img src="./assets/coordenacao-notebook.webp" alt="Eduardo Viegas consulta um notebook apoiado na mão, diante de uma parede azul-escura" width="1100" height="1029" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto coord-foto--paisagem" style="--enquadre: 50% 50%" data-sem-reserva>
+              <img src="./assets/coordenacao-canva.webp" alt="Eduardo Viegas sorri e aponta para o celular, que mostra a logo do Canva" width="1200" height="797" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto" style="--enquadre: 50% 55%" data-sem-reserva>
+              <img src="./assets/coordenacao-bombons.webp" alt="Bombons decorados com doce de leite, cerejas e flores de açúcar sobre uma bandeja" width="960" height="1280" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto" style="--enquadre: 50% 78%" data-sem-reserva>
+              <img src="./assets/coordenacao-caixa.webp" alt="Caixa de papel kraft com doze bombons decorados sobre uma base de madeira" width="960" height="1280" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto" style="--enquadre: 50% 6%" data-sem-reserva>
+              <img src="./assets/coordenacao-dupla.webp" alt="Eduardo Viegas e uma mulher de blazer laranja posam lado a lado diante de uma parede branca com relevo" width="1100" height="1518" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto" style="--enquadre: 50% 50%" data-sem-reserva>
+              <img src="./assets/coordenacao-espelho.webp" alt="Eduardo Viegas, agachado, tira uma foto no espelho de um apartamento vazio" width="1400" height="630" loading="lazy" decoding="async">
+            </li>
+            <li class="midia galeria-foto coord-foto coord-foto--larga coord-foto--paisagem" style="--enquadre: 75% 55%" data-sem-reserva>
+              <img src="./assets/coordenacao-apartamento.webp" alt="Sala de um apartamento com piso claro, luminárias pendentes trançadas, estante de madeira e janela ampla" width="1400" height="631" loading="lazy" decoding="async">
+            </li>
+          </ul>
+          <figcaption>Bastidores de projetos que coordenei com a minha equipe.</figcaption>
+        </figure>
+
+        <p class="galeria-texto revelar">Coordenei, com a minha equipe, projetos para marcas como <strong>Galpão da Moldura</strong>, <strong>Rica e Chic</strong>, <strong>Luciana Alencar Confeitaria</strong> e <strong>Imobiliária Aliança</strong>, entre outras. Na Imobiliária Aliança, atuei com marketing e corretagem. Atuei no planejamento, na organização das etapas e no acompanhamento das entregas, alinhando o trabalho da equipe aos objetivos de cada projeto.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJETOS SELECIONADOS
+         ============================================================ -->
+    <section id="projetos" class="secao secao-projetos" aria-labelledby="projetos-titulo">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <div>
+            <p class="sobrelinha">Projetos selecionados</p>
+            <h2 id="projetos-titulo" class="secao-titulo">Ideias que saíram do papel.</h2>
+          </div>
+          <p class="secao-intro">Em cada projeto, o contexto, o que eu fiz e o que foi entregue.</p>
+        </header>
+
+        <!-- CASE EM DESTAQUE — CANAÃ DIGITAL -->
+        <article class="case case-destaque" aria-labelledby="case-canaa-titulo">
+          <!-- SUBSTITUIR — CAPA DO CASE
+               ./assets/canaa-digital-capa.webp (horizontal 16:9, 1600 × 900 px): hoje é a logo da Canaã Digital.
+               Pode ser trocada pelo banner do canal. Ajuste o alt para descrever a imagem. -->
+          <figure class="midia case-capa revelar">
+            <div class="midia-reserva capa-canaa" aria-hidden="true">
+              <span class="capa-topo">
+                <span class="capa-rotulo">Canal no YouTube</span>
+                <span class="capa-play"><svg viewBox="0 0 24 24"><path d="M6 4.5v15L19 12z" fill="currentColor"/></svg></span>
+              </span>
+              <span class="capa-base">
+                <span class="capa-nome">Canaã<br>Digital</span>
+                <span class="capa-temas">Marcas · Negócios · Cultura pop</span>
+              </span>
+            </div>
+            <img src="./assets/canaa-digital-capa.webp" alt="Logo da Canaã Digital em dourado sobre fundo escuro" width="1600" height="900" loading="lazy" decoding="async">
+          </figure>
+
+          <div class="case-corpo">
+            <div class="case-cabeca revelar">
+              <p class="case-meta"><span class="case-num">01</span> Projeto autoral · YouTube</p>
+              <h3 id="case-canaa-titulo" class="case-titulo">Canaã Digital</h3>
+              <p class="case-resumo">Canal no YouTube com histórias sobre marcas, negócios e cultura pop.</p>
+              <!-- EDITAR: link do canal. Se ficar vazio (href=""), o link não aparece. -->
+              <a class="link-seta link-real" href="https://www.youtube.com/@canaa.digital">
+                Assistir no YouTube
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </div>
+
+            <!-- EDITAR: contexto, contribuição e entregas -->
+            <dl class="case-fatos revelar" data-atraso="1">
+              <div>
+                <dt>Contexto</dt>
+                <dd>Canal próprio no YouTube, criado para contar histórias sobre marcas, negócios e cultura pop.</dd>
+              </div>
+              <div>
+                <dt>Minha contribuição</dt>
+                <dd>Cuido do projeto de ponta a ponta: planejo os temas, escrevo o roteiro, gravo, edito e escolho a imagem que vai apresentar cada história ao público.</dd>
+              </div>
+              <div>
+                <dt>Entregas</dt>
+                <dd>
+                  <ul class="lista-entregas">
+                    <li>Planejamento de temas</li>
+                    <li>Roteiros</li>
+                    <li>Vídeos gravados e editados</li>
+                    <li>Capas (thumbnails)</li>
+                  </ul>
+                </dd>
+              </div>
+              <!-- EDITAR — RESULTADOS (opcional): inclua apenas dados verificáveis, com período e fonte.
+                   Para ativar, remova as marcas de comentário em volta do bloco abaixo e preencha.
+              <div>
+                <dt>Resultados</dt>
+                <dd>00 mil visualizações entre mês/ano e mês/ano (fonte: YouTube Studio).</dd>
+              </div>
+              -->
+            </dl>
+          </div>
+
+          <!-- SUBSTITUIR — MINIATURAS DOS VÍDEOS
+               Capas em 16:9 (1280 × 720 px): ./assets/canaa-digital-01.webp, -02.webp e -03.webp.
+               Cada capa abre o vídeo no YouTube (troque o href). Só aparecem as capas que existirem. -->
+          <div class="case-galeria">
+            <p class="miniaturas-rotulo">Capas de vídeos do canal <span>· clique para assistir</span></p>
+            <div class="case-miniaturas">
+              <a class="midia miniatura" href="https://www.youtube.com/watch?v=NGog5vGE5bE" target="_blank" rel="noopener">
+                <img src="./assets/canaa-digital-01.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="miniatura-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+                <span class="visualmente-oculto">Vídeo 1 da Canaã Digital no YouTube (abre em nova aba)</span>
+              </a>
+              <a class="midia miniatura" href="https://www.youtube.com/watch?v=I_lQLg-L2us" target="_blank" rel="noopener">
+                <img src="./assets/canaa-digital-02.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="miniatura-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+                <span class="visualmente-oculto">Vídeo 2 da Canaã Digital no YouTube (abre em nova aba)</span>
+              </a>
+              <a class="midia miniatura" href="https://www.youtube.com/watch?v=w6bCM_27KzA" target="_blank" rel="noopener">
+                <img src="./assets/canaa-digital-03.webp" alt="" width="1280" height="720" loading="lazy" decoding="async">
+                <span class="miniatura-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+                <span class="visualmente-oculto">Vídeo 3 da Canaã Digital no YouTube (abre em nova aba)</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- EDITAR — NOVOS CASES
+             Os dois cases abaixo são modelos e ficam ocultos enquanto tiverem o atributo data-rascunho.
+             Para conferir como ficam, abra index.html?rascunho no navegador.
+             Para publicar: preencha os textos, coloque a imagem em ./assets/ e apague data-rascunho.
+             Para mais cases, copie um <article> inteiro e troque o número e o id. -->
+        <div class="cases-menores">
+          <article class="case case-menor revelar" data-rascunho aria-labelledby="case-02-titulo">
+            <!-- SUBSTITUIR: ./assets/case-02-capa.webp (4:3, por exemplo 1600 × 1200 px) -->
+            <figure class="midia case-capa case-capa--menor">
+              <div class="midia-reserva capa-simples" aria-hidden="true"><span>Comunicação<br>institucional</span></div>
+              <img src="./assets/case-02-capa.webp" alt="Descreva a imagem do projeto" width="1600" height="1200" loading="lazy" decoding="async">
+            </figure>
+            <p class="case-meta"><span class="case-num">02</span> Comunicação institucional</p>
+            <h3 id="case-02-titulo" class="case-titulo case-titulo--menor">Nome do projeto</h3>
+            <p class="case-resumo">Uma frase que apresente o projeto.</p>
+            <dl class="case-fatos case-fatos--compacto">
+              <div><dt>Contexto</dt><dd>Para quem foi e qual era o desafio.</dd></div>
+              <div><dt>Minha contribuição</dt><dd>O que você planejou, coordenou ou produziu.</dd></div>
+              <div><dt>Entregas</dt><dd>Peças, canais e formatos entregues.</dd></div>
+            </dl>
+          </article>
+
+          <article class="case case-menor revelar" data-rascunho data-atraso="1" aria-labelledby="case-03-titulo">
+            <!-- SUBSTITUIR: ./assets/case-03-capa.webp (4:3, por exemplo 1600 × 1200 px) -->
+            <figure class="midia case-capa case-capa--menor">
+              <div class="midia-reserva capa-simples" aria-hidden="true"><span>MS Flash</span></div>
+              <img src="./assets/case-03-capa.webp" alt="Descreva a imagem do projeto" width="1600" height="1200" loading="lazy" decoding="async">
+            </figure>
+            <p class="case-meta"><span class="case-num">03</span> Categoria do projeto</p>
+            <h3 id="case-03-titulo" class="case-titulo case-titulo--menor">MS Flash</h3>
+            <p class="case-resumo">Uma frase que apresente o projeto.</p>
+            <dl class="case-fatos case-fatos--compacto">
+              <div><dt>Contexto</dt><dd>Para quem foi e qual era o desafio.</dd></div>
+              <div><dt>Minha contribuição</dt><dd>O que você planejou, coordenou ou produziu.</dd></div>
+              <div><dt>Entregas</dt><dd>Peças, canais e formatos entregues.</dd></div>
+            </dl>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TRABALHOS PARA PARLAMENTARES
+         ============================================================ -->
+    <!-- EDITAR — TRABALHOS PARA PARLAMENTARES
+         · Cada parlamentar é um bloco <article class="parlamentar">, com foto, nome, texto e lista própria.
+           Os números de cada bloco contam só os trabalhos daquele bloco. Para incluir outro parlamentar,
+           copie o bloco de Paes Landim (o mais simples) e troque foto, nome, texto e a lista.
+         · Destaques: os quatro cartões dentro de .videos-grade. Em cada um, troque o link, o formato e o ano,
+           o título e a lista "Minha contribuição". Cores de capa: capa-reels--petroleo, --ambar, --claro ou --grafite.
+         · Lista completa (botão "Ver todos"): cada trabalho é um <li> em .arquivo-lista, do mais recente para o
+           mais antigo. Para incluir um novo, copie um <li> inteiro para o topo da lista e troque link, título,
+           formato, ano e contribuição. Em data-formato use: reels, post, carrossel, design ou imagem.
+           Os números (total e por formato) se atualizam sozinhos.
+         · Fotos no Flickr: o botão ao lado de "Ver todos" (classe botao-flickr). Para trocar o álbum, mude o href.
+         · Vídeo que toca dentro do site (YouTube ou MP4 próprio): use o modelo comentado no fim desta seção.
+         · A seção e o item "Parlamentares" do menu somem se não houver nenhum trabalho publicado. -->
+    <section id="parlamentares" class="secao secao-videos" aria-labelledby="parlamentares-titulo">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <div>
+            <p class="sobrelinha sobrelinha--clara">Trabalhos para parlamentares</p>
+            <h2 id="parlamentares-titulo" class="secao-titulo">Comunicação parlamentar nas <span class="destaque">redes</span>.</h2>
+          </div>
+          <p class="secao-intro">Reels, fotos, posts e peças de design que produzi para mandatos parlamentares, com o formato de cada trabalho e o que eu fiz nele.</p>
+        </header>
+
+        <!-- ===== Florentino Neto ===== -->
+        <article class="parlamentar" aria-labelledby="parlamentar-florentino">
+        <div class="cliente revelar">
+          <!-- SUBSTITUIR — FOTO DE BASTIDORES: ./assets/bastidores-camara.webp (vertical 4:5, 1200 × 1500 px).
+               Sem o arquivo, a foto e a legenda somem e o bloco volta a ter só o texto e os números. -->
+          <figure class="cliente-foto" data-sem-reserva>
+            <div class="midia cliente-foto-quadro">
+              <img src="./assets/bastidores-camara.webp" alt="Eduardo Viegas, agachado, grava com o celular uma reunião na Câmara dos Deputados" width="1200" height="1500" loading="lazy" decoding="async">
+            </div>
+            <figcaption>Bastidores: gravação na Câmara dos Deputados.</figcaption>
+          </figure>
+          <div class="cliente-cabeca">
+            <p class="video-meta">Deputado federal · 2025–2026</p>
+            <h3 id="parlamentar-florentino" class="cliente-nome">Florentino Neto</h3>
+            <p class="cliente-texto">Conteúdo para as redes do deputado: fotografia, gravação e edição de Reels, roteiros, posts, carrosséis e peças de design feitas sem IA.</p>
+          </div>
+          <dl class="cliente-numeros">
+            <div><dt>Trabalhos</dt><dd data-conta="todos">56</dd></div>
+            <div><dt>Reels</dt><dd data-conta="reels">37</dd></div>
+            <div><dt>Posts e carrosséis</dt><dd data-conta="post carrossel">14</dd></div>
+            <div><dt>Design e foto</dt><dd data-conta="design imagem">5</dd></div>
+          </dl>
+        </div>
+
+        <p class="bloco-rotulo">Destaques</p>
+        <div class="videos-grade">
+          <article class="video-card video-card--vertical revelar">
+            <a class="video-tela capa-reels capa-reels--petroleo" href="https://www.instagram.com/p/DZ2nNCmtYdt/" target="_blank" rel="noopener">
+              <span class="capa-reels-topo"><span>Reels · 2026</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+              <h4 class="capa-reels-titulo">Trajetória na política</h4>
+              <span class="capa-reels-acao">Ver no Instagram <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+            <ul class="video-papel" aria-label="Minha contribuição">
+              <li>Roteiro</li>
+              <li>Gravação</li>
+              <li>Edição</li>
+            </ul>
+          </article>
+
+          <article class="video-card video-card--vertical revelar" data-atraso="1">
+            <a class="video-tela capa-reels capa-reels--ambar" href="https://www.instagram.com/p/DZEISWCMGBt/" target="_blank" rel="noopener">
+              <span class="capa-reels-topo"><span>Reels · 2026</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+              <h4 class="capa-reels-titulo">Agenda semanal do deputado Florentino Neto</h4>
+              <span class="capa-reels-acao">Ver no Instagram <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+            <ul class="video-papel" aria-label="Minha contribuição">
+              <li>Roteiro</li>
+              <li>Gravação</li>
+              <li>Edição</li>
+            </ul>
+          </article>
+
+          <article class="video-card video-card--vertical revelar" data-atraso="2">
+            <a class="video-tela capa-reels capa-reels--claro" href="https://www.instagram.com/p/DPPgsIcj2Kf/" target="_blank" rel="noopener">
+              <span class="capa-reels-topo"><span>Reels · 2025</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+              <h4 class="capa-reels-titulo">Lula sanciona projeto relatado por Florentino Neto</h4>
+              <span class="capa-reels-acao">Ver no Instagram <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+            <ul class="video-papel" aria-label="Minha contribuição">
+              <li>Gravação</li>
+              <li>Edição</li>
+            </ul>
+          </article>
+
+          <article class="video-card video-card--vertical revelar" data-atraso="2">
+            <a class="video-tela capa-reels capa-reels--grafite" href="https://www.instagram.com/p/DV0oUlRDimM/" target="_blank" rel="noopener">
+              <span class="capa-reels-topo"><span>Reels · 2026</span><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+              <h4 class="capa-reels-titulo">Batalha de Jenipapo</h4>
+              <span class="capa-reels-acao">Ver no Instagram <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            </a>
+            <ul class="video-papel" aria-label="Minha contribuição">
+              <li>Criação</li>
+              <li>CapCut</li>
+              <li>Photoshop</li>
+            </ul>
+          </article>
+        </div>
+
+        <div class="arquivo">
+          <div class="arquivo-acoes">
+            <!-- Sem JavaScript o botão fica oculto e a lista aparece aberta. -->
+            <button type="button" class="arquivo-botao" aria-expanded="false" aria-controls="arquivo-florentino" hidden>
+              <span class="arquivo-botao-fechado">Ver todos os <span data-conta="todos">56</span> trabalhos</span>
+              <span class="arquivo-botao-aberto">Recolher a lista</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <!-- Fotos que eu tirei do deputado, no Flickr. Para trocar o álbum, mude o href. -->
+            <a class="botao-flickr" href="https://www.flickr.com/photos/florentinonacamara/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 8h3l1.6-2.4h6.8L17 8h3v11H4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><circle cx="12" cy="13.3" r="3.3" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+              Fotos no Flickr
+              <svg class="botao-flickr-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="visualmente-oculto">(abre em nova aba)</span>
+            </a>
+          </div>
+          <div class="arquivo-corpo" id="arquivo-florentino">
+            <div class="filtros" role="group" aria-label="Filtrar por formato" hidden>
+              <button type="button" data-filtro="todos" aria-pressed="true">Todos <span data-conta="todos">56</span></button>
+              <button type="button" data-filtro="reels" aria-pressed="false">Reels <span data-conta="reels">37</span></button>
+              <button type="button" data-filtro="post" aria-pressed="false">Posts <span data-conta="post">10</span></button>
+              <button type="button" data-filtro="carrossel" aria-pressed="false">Carrosséis <span data-conta="carrossel">4</span></button>
+              <button type="button" data-filtro="design" aria-pressed="false">Design <span data-conta="design">4</span></button>
+              <button type="button" data-filtro="imagem" aria-pressed="false">Imagem <span data-conta="imagem">1</span></button>
+            </div>
+            <p class="arquivo-contagem visualmente-oculto" aria-live="polite"></p>
+            <ol class="arquivo-lista">
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/Df5BjCRNWCt/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Hospital Universitário de Parnaíba</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DfCKx5chHOV/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Entrega de vade-mécum</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição e cadastro de leads</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DfARoABt8DX/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Reunião da bancada do PT</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DcY4yBJRn8D/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Campanha eleitoral</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/Da3drcytjVE/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Instagram permite fotos</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/Dax8JsftZnt/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">+ 40 mil seguidores</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DZ2nNCmtYdt/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Trajetória na política</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="carrossel">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DZvbST2mcE9/?img_index=3" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Florentino em números</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Carrossel</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição do carrossel</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DZV5fUYtJJE/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Movidos pelo trabalho</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DZEISWCMGBt/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Agenda semanal do deputado Florentino Neto</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DY3dxNJMV3P/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Aprovado fim da escala 6x1</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DYkVZ14RsNO/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Pesquisa deputado federal</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DX_qjv2BICH/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Agentes comunitários de saúde</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DXw8onXxTA_/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">PL para valorização da cultura e fé</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DXUezCWkZiC/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Dia dos Povos Indígenas</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DXKZNvdkc-G/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Odontologia do Piauí</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DXHq64ikSwY/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Pesquisa deputado federal</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DWnAz0bDWs2/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Pesquisa sobre deputado federal</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DWmsXVujbhi/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Entrega de vans</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DWjFOJRDmzQ/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">+ de 39 mil seguidores</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DWXODdfD-wd/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Barragem Nova Algodões</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DV8vqIuDlX0/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Pesquisa de campanha</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DV3UIMHDpii/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Vídeo de ligação sobre regularização fundiária</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação no CapCut e no Canva</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DV0oUlRDimM/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Batalha de Jenipapo</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação no CapCut e no Photoshop</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DU3Wwr9kT7H/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Clima de Carnaval</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="post">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DU1LQAAD-kE/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Clima de Carnaval</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Post</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Criação do post</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="carrossel">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DUySOmUkTUl/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Clima de Carnaval</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Carrossel</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição do carrossel</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="carrossel">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DUvxtldkWEQ/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Clima de Carnaval</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Carrossel</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição do carrossel</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DUss9YekTMM/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Hit “Florentino Destrava” (música)</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="carrossel">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DUreZeVjBzv/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Clima de Carnaval</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Carrossel</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Edição do carrossel</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DUWNcdWD8jm/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Pacto Nacional Brasil contra o Feminicídio</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DUTaX18ETN6/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Retorno ao Congresso Nacional</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="design">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DUOPYySEdRL/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">HU de Parnaíba: lançamento da pedra fundamental</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Design</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Design sem uso de IA</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DSYXfowDxHv/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Projeto de lei para os biomédicos</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DSX3UoPkQZ4/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Piso salarial dos assistentes sociais</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DSTk7RSjEo2/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Comunidade acompanhando os detalhes da obra do Piscinão</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="design">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DSGqwZpDLcT/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Obra de drenagem do Piscinão</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Design</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Design sem uso de IA</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DSGZZZED4aB/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Agenda em Brasília</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DSGJ5bID3iB/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">20 anos da Rota das Emoções</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DRxcm_YDzea/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">TCC Antônio Augusto</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DRiUzS_D1dl/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Imposto de Renda Zero</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DRiBV9JD9P5/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Apoio à tecnologia para a Justiça do Trabalho</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="design">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DRNKmDGERVR/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Dia do Conselheiro Tutelar</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Design</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Design sem uso de IA</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DQZvzB9jxme/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Duplicação da BR-316 (PI) com o ministro Renan Filho</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DP11oAYj09E/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Dia do Professor e pautas voltadas para a educação</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DPzKjkHj1z5/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">20 anos do SUAS</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DPmFhxekTnX/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Secretaria da Defesa Civil sobre o Piscinão de Parnaíba</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DPekrlFEQZ2/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Agenda semanal do deputado federal Florentino Neto</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="design">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DPYj3urDAAt/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Dia de São Francisco de Assis</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Design</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Design sem uso de IA</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="imagem">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DPRU9Njjoda/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Florentino Neto e o ministro das Relações Exteriores, Mauro Vieira</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Imagem</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Fotografia com iPhone 16</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DPPgsIcj2Kf/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Lula sanciona projeto relatado por Florentino Neto</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DOwMKrzER2L/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Dia Nacional de Conscientização da Phelan-McDermid</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DOcNe1SDJ98/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Muito trabalho em Brasília</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DOKR4BWjLXc/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Investimento na saúde, com o ministro da Saúde Alexandre Padilha</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DN4AMfcj7Qa/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Luta pela síndrome de Phelan-McDermid</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+              <li data-formato="reels">
+                <a class="arquivo-item" href="https://www.instagram.com/p/DNWKf8mvbNf/" target="_blank" rel="noopener">
+                  <span class="arquivo-titulo">Atualizações sobre o Hospital Universitário</span>
+                  <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                  <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                </a>
+              </li>
+            </ol>
+          </div>
+        </div>
+        </article>
+
+        <!-- ===== Paes Landim ===== -->
+        <article class="parlamentar" aria-labelledby="parlamentar-paes-landim">
+          <div class="cliente cliente--invertido revelar">
+            <!-- SUBSTITUIR — FOTO DE BASTIDORES: ./assets/bastidores-paes-landim.webp (horizontal 4:3, 1200 × 900 px).
+                 Sem o arquivo, a foto e a legenda somem e o bloco fica só com o texto. -->
+            <figure class="cliente-foto cliente-foto--paisagem" data-sem-reserva>
+              <div class="midia cliente-foto-quadro">
+                <img src="./assets/bastidores-paes-landim.webp" alt="Eduardo Viegas grava com o celular Paes Landim, que sorri sentado à mesa" width="1200" height="900" loading="lazy" decoding="async">
+              </div>
+              <figcaption>Bastidores: gravação com Paes Landim.</figcaption>
+            </figure>
+            <div class="cliente-cabeca">
+              <p class="video-meta">Deputado federal · 2025–2026</p>
+              <h3 id="parlamentar-paes-landim" class="cliente-nome">Paes Landim</h3>
+              <p class="cliente-texto">Gravação e edição de Reels para as redes do deputado.</p>
+            </div>
+          </div>
+
+          <div class="arquivo arquivo--aberto">
+            <p class="bloco-rotulo">Os <span data-conta="todos">7</span> trabalhos</p>
+            <div class="arquivo-corpo">
+              <ol class="arquivo-lista">
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/Df2un_ihwmr/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Balé Russo</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DeuW-vSh0wT/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Apoio a Flávio Bolsonaro</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DZdcWw8h58r/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Exposição de André Pessoa sobre Niède Guidon</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DXxW56mh98E/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Barragem do Jenipapo</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DVuE3amga1x/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">O legado de Niède Guidon</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DUq2ep3gfLF/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Tristeza pelo rebaixamento do Parnahyba Sport Club</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DLBHeNTAKrX/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Homenagem à arqueóloga Niède Guidon</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+
+        <!-- MODELO — VÍDEO QUE TOCA DENTRO DO SITE. Copie para dentro de .videos-grade e tire do comentário.
+             YouTube: data-youtube="CÓDIGO" (o trecho depois de v= ou de /shorts/) e o link completo no href.
+             Arquivo próprio: salve em ./assets/videos/ (MP4, de preferência até 20 MB) e use o caminho em href e em data-video.
+             Formato horizontal: troque video-card--vertical por video-card--horizontal e a capa para 1280 × 720 px.
+        <article class="video-card video-card--vertical">
+          <a class="video-tela video-gatilho midia" href="https://www.youtube.com/shorts/CODIGO" data-youtube="CODIGO" aria-describedby="video-01-titulo">
+            <span class="visualmente-oculto">Assistir ao vídeo</span>
+            <span class="midia-reserva video-reserva" aria-hidden="true"></span>
+            <img src="./assets/videos/video-01-capa.webp" alt="" width="1080" height="1920" loading="lazy" decoding="async">
+            <span class="video-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M7 4.5v15L19.5 12z" fill="currentColor"/></svg></span>
+          </a>
+          <div class="video-info">
+            <p class="video-meta">Parlamentar · Formato · Ano</p>
+            <h4 id="video-01-titulo" class="video-titulo">Título do vídeo</h4>
+            <ul class="video-papel" aria-label="Minha contribuição"><li>Gravação</li><li>Edição</li></ul>
+          </div>
+        </article>
+        -->
+      </div>
+    </section>
+
+    <!-- ============================================================
+         TRABALHOS PARA IGREJA
+         ============================================================ -->
+    <!-- EDITAR — TRABALHOS PARA IGREJA
+         · Mesma estrutura dos parlamentares, em versão clara: um bloco <article class="igreja"> por igreja,
+           com nome, texto, números e lista própria. Para incluir outra igreja, copie o bloco inteiro.
+         · Cada trabalho é um <li> em .arquivo-lista, do mais recente para o mais antigo. Para incluir um novo,
+           copie um <li> inteiro para o topo da lista e troque link, título, formato, ano e contribuição.
+         · Os números se atualizam sozinhos: "Reels" conta os itens com data-formato="reels" e "Roteiros"
+           conta os itens cuja contribuição tem a palavra "Roteiro".
+         · A seção e o item "Igreja" do menu somem se a lista ficar vazia. -->
+    <section id="igreja" class="secao secao-igreja" aria-labelledby="igreja-titulo">
+      <div class="container">
+        <header class="secao-cabecalho">
+          <div>
+            <p class="sobrelinha">Trabalhos para igreja</p>
+            <h2 id="igreja-titulo" class="secao-titulo">Reels para as redes da <span class="destaque">igreja</span>.</h2>
+          </div>
+          <p class="secao-intro">Vídeos que produzi para as redes da igreja, com o que eu fiz em cada trabalho.</p>
+        </header>
+
+        <!-- ===== Igreja de Cristo Logos ===== -->
+        <article class="igreja" aria-labelledby="igreja-logos">
+          <div class="cliente revelar">
+            <div class="cliente-cabeca">
+              <p class="video-meta">Igreja · 2025–2026</p>
+              <h3 id="igreja-logos" class="cliente-nome">Igreja de Cristo Logos</h3>
+              <p class="cliente-texto">Gravação e edição de Reels para as redes da igreja e, em parte deles, também o roteiro.</p>
+            </div>
+            <dl class="cliente-numeros cliente-numeros--dois">
+              <div><dt>Reels</dt><dd data-conta="reels">9</dd></div>
+              <div><dt>Roteiros</dt><dd data-conta="papel:roteiro">6</dd></div>
+            </dl>
+          </div>
+
+          <div class="arquivo arquivo--aberto">
+            <p class="bloco-rotulo">Os <span data-conta="todos">9</span> trabalhos</p>
+            <div class="arquivo-corpo">
+              <ol class="arquivo-lista">
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/Dd1BvvQBN1v/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Com que atitude devemos orar?</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/Dc_OrveuwDm/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">O que cremos a respeito do Espírito Santo?</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DbS75v2OPi7/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">O que é fé em Jesus Cristo?</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DV8c2PvyYqu/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">O que Deus requer nos mandamentos?</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DUjKakvEb_c/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Como glorificamos a Deus?</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DTEm1D3jldT/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Devocional Profundidade Bíblica</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2026</span><span class="arquivo-papel">Roteiro, gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DRsWkm3EWMR/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Rede de Casais Logos</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DLh-2haOBoV/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">Celebração dos 4 anos da Igreja de Cristo Logos</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+                <li data-formato="reels">
+                  <a class="arquivo-item" href="https://www.instagram.com/p/DKHa2J_uERT/" target="_blank" rel="noopener">
+                    <span class="arquivo-titulo">DAY ONE Conference – OVERFLOW</span>
+                    <span class="arquivo-detalhes"><span class="arquivo-formato">Reels</span><span class="arquivo-ano">2025</span><span class="arquivo-papel">Gravação e edição</span></span>
+                    <svg class="arquivo-seta" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="visualmente-oculto">(abre no Instagram)</span>
+                  </a>
+                </li>
+              </ol>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ÊXODO QUADROS
+         ============================================================ -->
+    <!-- EDITAR — ÊXODO QUADROS
+         · Mesmo visual da seção de coordenação (classe secao-azul). Ordem: título, imagens e texto.
+         · SUBSTITUIR — FOTOS em ./assets/exodo-*.webp. A primeira foto é a de destaque.
+           Em cada linha (.exodo-linha) as fotos ficam com a mesma altura. Em --r vai a proporção da foto
+           (largura ÷ altura; 1.3333 = horizontal 4:3, .75 = vertical 3:4) e em --r-celular a do celular.
+           --enquadre ajusta o enquadramento quando a proporção corta um pouco a foto.
+         · Painel de anúncios: ./assets/exodo-painel.webp. Ao clicar, abre ampliado; sem JavaScript, abre a imagem.
+         · As fotos surgem em sequência ao rolar; com "reduzir movimento" ligado, aparecem paradas. -->
+    <section id="exodo" class="secao secao-azul" aria-labelledby="exodo-titulo">
+      <div class="container">
+        <div class="galeria-cabeca revelar">
+          <p class="sobrelinha">Negócio próprio</p>
+          <h2 id="exodo-titulo" class="secao-titulo">Da foto à venda: o que construímos na <span class="destaque">Êxodo Quadros</span></h2>
+        </div>
+
+        <div class="exodo-galeria">
+          <div class="exodo-linha">
+            <div class="midia galeria-foto exodo-foto" style="--r: 1.3333" data-sem-reserva>
+              <img src="./assets/exodo-ipe.webp" alt="Eduardo Viegas e Rebeca, sorrindo, apresentam um par de quadros com um ipê-amarelo florido contra o céu azul" width="1600" height="1200" loading="lazy" decoding="async">
+            </div>
+            <div class="midia galeria-foto exodo-foto" style="--r: .75; --r-celular: .8; --enquadre: 50% 100%" data-sem-reserva>
+              <img src="./assets/exodo-praia.webp" alt="Eduardo Viegas e Rebeca atrás de três quadros com fotos do mar ao amanhecer" width="1000" height="1499" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="exodo-linha">
+            <div class="midia galeria-foto exodo-foto" style="--r: .75; --r-celular: .8; --enquadre: 50% 100%" data-sem-reserva>
+              <img src="./assets/exodo-leao.webp" alt="Rebeca sentada ao lado de um quadro vertical com o rosto de um leão" width="1000" height="1506" loading="lazy" decoding="async">
+            </div>
+            <div class="midia galeria-foto exodo-foto" style="--r: 1.3333" data-sem-reserva>
+              <img src="./assets/exodo-arvore.webp" alt="Rebeca apoia o queixo nas mãos sobre um quadro horizontal com uma grande árvore iluminada" width="1400" height="1050" loading="lazy" decoding="async">
+            </div>
+            <div class="midia galeria-foto exodo-foto" style="--r: .75; --r-celular: .8; --enquadre: 50% 15%" data-sem-reserva>
+              <img src="./assets/exodo-familia-leoes.webp" alt="Rebeca ao lado de um quadro com uma família de leões" width="1000" height="1500" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <div class="exodo-linha">
+            <div class="midia galeria-foto exodo-foto" style="--r: .75; --r-celular: .8; --enquadre: 50% 0%" data-sem-reserva>
+              <img src="./assets/exodo-bastidores.webp" alt="Eduardo Viegas mexe no celular, sentado, com um quadro pendurado na parede atrás dele" width="1000" height="1500" loading="lazy" decoding="async">
+            </div>
+            <div class="midia galeria-foto exodo-foto" style="--r: 1.5" data-sem-reserva>
+              <img src="./assets/exodo-por-do-sol.webp" alt="Rebeca sentada no chão ao lado de um quadro com uma árvore ao pôr do sol refletida na água" width="1400" height="934" loading="lazy" decoding="async">
+            </div>
+          </div>
+          <figure class="galeria exodo-painel" data-sem-reserva>
+            <a class="midia galeria-foto exodo-painel-link" href="./assets/exodo-painel.webp" data-ampliar="Painel de anúncios · campanhas ilustrativas" aria-haspopup="dialog">
+              <img src="./assets/exodo-painel.webp" alt="Painel de anúncios da Êxodo Quadros com oito campanhas ilustrativas de venda de quadros, em formato de imagem, carrossel e vídeo, sem resultados preenchidos" width="1672" height="941" loading="lazy" decoding="async">
+              <span class="exodo-ampliar-selo" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="m15.5 15.5 5 5M10.5 7.5v6M7.5 10.5h6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>Ampliar</span>
+              <span class="visualmente-oculto">(abre a imagem ampliada)</span>
+            </a>
+            <figcaption>Painel de anúncios da Êxodo Quadros com campanhas ilustrativas. Clique ou toque na imagem para ampliar.</figcaption>
+          </figure>
+        </div>
+
+        <p class="galeria-texto revelar">Eu e a Rebeca criamos a <strong>Êxodo Quadros</strong> para vender quadros personalizados. Fotografávamos os produtos, criávamos os anúncios e gerenciávamos campanhas de tráfego pago. Também coordenávamos a equipe, organizávamos as etapas do trabalho e acompanhávamos as vendas. Foi nessa rotina que aprendi a conectar as decisões de marketing ao dia a dia do negócio.</p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CONTATO
+         ============================================================ -->
+    <section id="contato" class="secao" aria-labelledby="contato-titulo">
+      <div class="container">
+        <div class="contato-cartao revelar">
+          <!-- SUBSTITUIR — FOTO DO CONTATO: ./assets/eduardo-congresso.webp (horizontal 4:3, 1600 × 1200 px).
+               Sem o arquivo, a foto some e o cartão volta ao layout de duas colunas. -->
+          <figure class="midia contato-foto" data-sem-reserva>
+            <img src="./assets/eduardo-congresso.webp" alt="Eduardo Viegas de braços cruzados em frente ao Congresso Nacional, em Brasília" width="1600" height="1200" loading="lazy" decoding="async">
+          </figure>
+          <div class="contato-texto">
+            <p class="sobrelinha sobrelinha--clara">Contato</p>
+            <h2 id="contato-titulo" class="contato-titulo">Vamos conversar<span class="contato-q">?</span></h2>
+            <p>Se você procura alguém para planejar, coordenar ou colocar um projeto de conteúdo de pé, me mande uma mensagem.</p>
+          </div>
+
+          <!-- EDITAR — CANAIS DE CONTATO
+               Cole o link real dentro de href="". Canal com href vazio não aparece no site.
+               Formatos: mailto:seunome@email.com · https://www.linkedin.com/in/seu-perfil
+                         https://wa.me/5561999999999 (DDI + DDD + número, só dígitos)
+                         https://www.youtube.com/@seu-canal · https://www.instagram.com/seu-perfil -->
+          <ul class="contato-lista">
+            <li>
+              <a class="contato-link link-real" href="mailto:eduviegaspro@gmail.com">
+                <span>E-mail <small>eduviegaspro@gmail.com</small></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contato-link link-real" href="https://www.linkedin.com/in/eduardo-viegas-3286b8405/">
+                <span>LinkedIn <small>Eduardo Viegas</small></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contato-link link-real" href="https://wa.me/5561995620075">
+                <span>WhatsApp <small>(61) 99562-0075</small></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contato-link link-real" href="https://www.youtube.com/@canaa.digital">
+                <span>YouTube <small>@canaa.digital</small></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+            <li>
+              <a class="contato-link link-real" href="https://www.instagram.com/canaadigital/">
+                <span>Instagram <small>@canaadigital</small></span>
+                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 17 17 7M8 7h9v9" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape-inner">
+      <p>© <span data-ano>2026</span> Eduardo Viegas · Marketing e comunicação em Brasília</p>
+      <a href="#topo">
+        Voltar ao topo
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 19V5M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var raiz = document.documentElement;
+
+      /* Imagens opcionais: mostra quando carregam; se faltarem, ficam as composições de reserva. */
+      document.querySelectorAll('.midia > img').forEach(function (img) {
+        var figura = img.parentElement;
+        function ok() { figura.classList.add('is-carregada'); }
+        function falhou() {
+          var bloco = img.closest('[data-sem-reserva]');
+          if (bloco) bloco.remove();
+          else if (figura.classList.contains('miniatura')) figura.remove();
+          else img.remove();
+        }
+        if (img.complete) { img.naturalWidth > 0 ? ok() : falhou(); }
+        else {
+          img.addEventListener('load', ok, { once: true });
+          img.addEventListener('error', falhou, { once: true });
+        }
+      });
+
+      /* Links sem endereço real saem da página (reforço para navegadores antigos). */
+      document.querySelectorAll('a.link-real').forEach(function (a) {
+        var href = (a.getAttribute('href') || '').trim();
+        if (!href || href === '#') {
+          var item = a.closest('.contato-lista > li');
+          (item || a).remove();
+        }
+      });
+      var lista = document.querySelector('.contato-lista');
+      if (lista && !lista.querySelector('a')) lista.remove();
+
+      /* Trabalhos para parlamentares e para igreja: sem nada publicado, a seção e o item do menu saem da página. */
+      ['parlamentares', 'igreja'].forEach(function (id) {
+        var secao = document.getElementById(id);
+        if (secao && !raiz.classList.contains('modo-rascunho') &&
+            !secao.querySelector('.video-card:not([data-rascunho]), .arquivo-lista li')) {
+          var link = document.querySelector('.nav-lista a[href="#' + id + '"]');
+          if (link) link.parentElement.remove();
+          secao.remove();
+        }
+      });
+
+      /* Listas de trabalhos: uma por parlamentar ou igreja, com números, filtros e botão "Ver todos" próprios */
+      document.querySelectorAll('.arquivo').forEach(function (arquivo) {
+        var escopo = arquivo.closest('.parlamentar, .igreja') || document;
+        /* Botão "Ver todos": abre e recolhe a lista. */
+        var botaoArquivo = arquivo.querySelector('.arquivo-botao');
+        var corpoArquivo = arquivo.querySelector('.arquivo-corpo');
+        if (botaoArquivo && corpoArquivo) {
+          corpoArquivo.hidden = true;
+          botaoArquivo.hidden = false;
+          botaoArquivo.addEventListener('click', function () {
+            var abrir = botaoArquivo.getAttribute('aria-expanded') !== 'true';
+            botaoArquivo.setAttribute('aria-expanded', String(abrir));
+            corpoArquivo.hidden = !abrir;
+          });
+        }
+
+        var itensArquivo = Array.prototype.slice.call(arquivo.querySelectorAll('.arquivo-lista > li'));
+        var contarFormato = function (formatos) {
+          if (formatos === 'todos') return itensArquivo.length;
+          if (formatos.indexOf('papel:') === 0) {
+            var termo = formatos.slice(6).toLowerCase();
+            return itensArquivo.filter(function (li) {
+              var papel = li.querySelector('.arquivo-papel');
+              return papel && papel.textContent.toLowerCase().indexOf(termo) !== -1;
+            }).length;
+          }
+          var lista = formatos.split(' ');
+          return itensArquivo.filter(function (li) { return lista.indexOf(li.getAttribute('data-formato')) !== -1; }).length;
+        };
+        escopo.querySelectorAll('[data-conta]').forEach(function (el) {
+          el.textContent = contarFormato(el.getAttribute('data-conta'));
+        });
+
+        var filtros = arquivo.querySelector('.filtros');
+        var avisoFiltro = arquivo.querySelector('.arquivo-contagem');
+        if (filtros) {
+          var botoesFiltro = Array.prototype.slice.call(filtros.querySelectorAll('button[data-filtro]'));
+          botoesFiltro.forEach(function (b) {
+            var f = b.getAttribute('data-filtro');
+            if (f !== 'todos' && contarFormato(f) === 0) b.hidden = true;
+          });
+          filtros.hidden = false;
+          filtros.addEventListener('click', function (e) {
+            var escolhido = e.target.closest('button[data-filtro]');
+            if (!escolhido) return;
+            var f = escolhido.getAttribute('data-filtro');
+            botoesFiltro.forEach(function (b) { b.setAttribute('aria-pressed', String(b === escolhido)); });
+            var visiveis = 0;
+            itensArquivo.forEach(function (li) {
+              var mostra = f === 'todos' || li.getAttribute('data-formato') === f;
+              li.hidden = !mostra;
+              if (mostra) visiveis++;
+            });
+            if (avisoFiltro) avisoFiltro.textContent = visiveis === 1 ? 'Mostrando 1 trabalho.' : 'Mostrando ' + visiveis + ' trabalhos.';
+          });
+        }
+      });
+
+      /* Player: o vídeo só carrega quando a pessoa clica, e toca um de cada vez. */
+      var videoAtivo = null;
+      function fecharVideoAtivo() {
+        if (!videoAtivo) return;
+        videoAtivo.tela.replaceWith(videoAtivo.gatilho);
+        videoAtivo = null;
+      }
+      document.querySelectorAll('.video-gatilho').forEach(function (gatilho) {
+        gatilho.addEventListener('click', function (e) {
+          var youtube = (gatilho.getAttribute('data-youtube') || '').trim();
+          var arquivo = (gatilho.getAttribute('data-video') || '').trim();
+          if (!youtube && !arquivo) return; /* link comum: abre o vídeo no site de origem */
+          e.preventDefault();
+          fecharVideoAtivo();
+
+          var cartao = gatilho.closest('.video-card');
+          var tituloEl = cartao && cartao.querySelector('.video-titulo');
+          var titulo = tituloEl ? tituloEl.textContent.trim() : 'Vídeo';
+          var tela = document.createElement('div');
+          tela.className = 'video-tela';
+          var player;
+
+          if (youtube) {
+            player = document.createElement('iframe');
+            player.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(youtube) + '?autoplay=1&rel=0&playsinline=1';
+            player.title = titulo;
+            player.setAttribute('allow', 'autoplay; encrypted-media; picture-in-picture; fullscreen');
+            player.setAttribute('allowfullscreen', '');
+            player.setAttribute('referrerpolicy', 'strict-origin-when-cross-origin');
+          } else {
+            player = document.createElement('video');
+            player.controls = true;
+            player.autoplay = true;
+            player.playsInline = true;
+            player.preload = 'auto';
+            player.setAttribute('aria-label', titulo);
+            var capa = gatilho.querySelector('img');
+            if (capa && capa.complete && capa.naturalWidth > 0) player.poster = capa.currentSrc || capa.src;
+            var legenda = (gatilho.getAttribute('data-legenda') || '').trim();
+            if (legenda) {
+              var faixa = document.createElement('track');
+              faixa.kind = 'captions'; faixa.srclang = 'pt-BR'; faixa.label = 'Português';
+              faixa.src = legenda; faixa.default = true;
+              player.appendChild(faixa);
+            }
+            player.addEventListener('error', function () {
+              var tinhaFoco = document.activeElement === player;
+              var aviso = document.createElement('p');
+              aviso.className = 'video-erro';
+              aviso.tabIndex = -1;
+              aviso.textContent = 'Não foi possível carregar este vídeo.';
+              player.replaceWith(aviso);
+              if (tinhaFoco) aviso.focus();
+            });
+            player.src = arquivo;
+          }
+
+          player.className = 'video-player';
+          tela.appendChild(player);
+          gatilho.replaceWith(tela);
+          videoAtivo = { tela: tela, gatilho: gatilho };
+          player.focus();
+        });
+      });
+
+      /* Menu no celular */
+      var botao = document.querySelector('.nav-toggle');
+      var nav = document.getElementById('menu-principal');
+      var celular = window.matchMedia('(max-width: 860px)');
+      function abrirMenu(aberto) {
+        botao.setAttribute('aria-expanded', String(aberto));
+        nav.classList.toggle('is-aberto', aberto);
+      }
+      botao.addEventListener('click', function () {
+        abrirMenu(botao.getAttribute('aria-expanded') !== 'true');
+      });
+      nav.addEventListener('click', function (e) {
+        if (e.target.closest('a') && celular.matches) abrirMenu(false);
+      });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape' && botao.getAttribute('aria-expanded') === 'true') {
+          abrirMenu(false);
+          botao.focus();
+        }
+      });
+      document.addEventListener('click', function (e) {
+        if (botao.getAttribute('aria-expanded') === 'true' && !e.target.closest('.site-header')) abrirMenu(false);
+      });
+      if (celular.addEventListener) celular.addEventListener('change', function () { abrirMenu(false); });
+
+      /* Marca a seção atual no menu */
+      var links = Array.prototype.slice.call(document.querySelectorAll('.nav-lista a[href^="#"]'));
+      if ('IntersectionObserver' in window) {
+        var observaSecao = new IntersectionObserver(function (entradas) {
+          entradas.forEach(function (entrada) {
+            if (!entrada.isIntersecting) return;
+            links.forEach(function (l) {
+              if (l.getAttribute('href') === '#' + entrada.target.id) l.setAttribute('aria-current', 'true');
+              else l.removeAttribute('aria-current');
+            });
+          });
+        }, { rootMargin: '-45% 0px -50% 0px' });
+        /* Todas as seções são observadas: numa seção sem item no menu, nenhum item fica marcado. */
+        document.querySelectorAll('main section[id]').forEach(function (secao) { observaSecao.observe(secao); });
+      }
+
+      /* Entrada suave dos blocos, só se a pessoa não pediu menos movimento */
+      var menosMovimento = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      if (!menosMovimento && 'IntersectionObserver' in window) {
+        raiz.classList.add('anima');
+        var observaBloco = new IntersectionObserver(function (entradas) {
+          entradas.forEach(function (entrada) {
+            if (entrada.isIntersecting) {
+              entrada.target.classList.add('is-visivel');
+              observaBloco.unobserve(entrada.target);
+            }
+          });
+        }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
+        document.querySelectorAll('.revelar').forEach(function (el) { observaBloco.observe(el); });
+
+        /* Galerias azuis: as fotos que entram juntas na tela surgem uma depois da outra. */
+        var observaFoto = new IntersectionObserver(function (entradas) {
+          var ordem = 0;
+          entradas.forEach(function (entrada) {
+            if (!entrada.isIntersecting) return;
+            entrada.target.style.transitionDelay = (ordem++ * 110) + 'ms';
+            entrada.target.classList.add('is-visivel');
+            observaFoto.unobserve(entrada.target);
+          });
+        }, { rootMargin: '0px 0px -8% 0px', threshold: 0.12 });
+        document.querySelectorAll('.galeria-foto').forEach(function (el) { observaFoto.observe(el); });
+      }
+
+      /* Ampliar imagem: links com data-ampliar abrem a imagem numa janela por cima da página.
+         Sem suporte a <dialog>, o link abre a imagem normalmente. */
+      var gatilhosAmpliar = document.querySelectorAll('a[data-ampliar]');
+      if (gatilhosAmpliar.length && typeof HTMLDialogElement === 'function') {
+        var janela = document.createElement('dialog');
+        janela.className = 'ampliar';
+        janela.setAttribute('aria-labelledby', 'ampliar-titulo');
+        janela.innerHTML = '<div class="ampliar-barra"><div><p id="ampliar-titulo"></p><p class="ampliar-dica">Arraste para os lados para ver o painel inteiro.</p></div>' +
+          '<button type="button" class="ampliar-fechar">Fechar <span aria-hidden="true">✕</span></button></div>' +
+          '<div class="ampliar-area" tabindex="0" role="region" aria-label="Imagem ampliada"><img alt=""></div>';
+        document.body.appendChild(janela);
+        var janelaImg = janela.querySelector('img');
+        var janelaArea = janela.querySelector('.ampliar-area');
+        var janelaTitulo = janela.querySelector('#ampliar-titulo');
+        var abriuPor = null;
+        janela.querySelector('.ampliar-fechar').addEventListener('click', function () { janela.close(); });
+        janela.addEventListener('click', function (e) { if (e.target === janela) janela.close(); });
+        janela.addEventListener('close', function () { if (abriuPor) abriuPor.focus(); });
+        gatilhosAmpliar.forEach(function (link) {
+          link.addEventListener('click', function (e) {
+            e.preventDefault();
+            var miniatura = link.querySelector('img');
+            janelaImg.src = link.getAttribute('href');
+            janelaImg.alt = miniatura ? miniatura.alt : '';
+            janelaTitulo.textContent = link.getAttribute('data-ampliar') || '';
+            abriuPor = link;
+            janela.showModal();
+            janelaArea.scrollTop = 0;
+            janelaArea.scrollLeft = 0;
+          });
+        });
+      }
+
+      /* Ano no rodapé */
+      document.querySelectorAll('[data-ano]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
+    })();
+  </script>
+</body>
+</html>
